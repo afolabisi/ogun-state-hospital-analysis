@@ -1,0 +1,40 @@
+﻿table,column,type,description
+hospital_visits,visit_id,Number (PK),Unique visit/encounter ID (500001-505000)
+hospital_visits,patient_id,Number (FK),Links to dim_patients.patient_id
+hospital_visits,disease_id,Number (FK),Links to dim_diseases.disease_id (main diagnosis)
+hospital_visits,department_id,Number (FK),Links to dim_departments.department_id
+hospital_visits,visit_date,Date,"Date of visit, 2023-01-01 to 2025-12-31"
+hospital_visits,admission_type,Text,"Outpatient, Inpatient or Emergency (some entered as ""In-patient"")"
+hospital_visits,severity,Text,"Mild, Moderate or Severe"
+hospital_visits,length_of_stay_days,Number,Days spent in hospital (0 for outpatient)
+hospital_visits,treatment_cost_ngn,Number,Total bill in Nigerian Naira (contains outliers)
+hospital_visits,outcome,Text,"Recovered, Improved, Referred, Discharged against advice, Died (some lowercase)"
+hospital_visits,readmitted_within_30d,Number,"1 = patient returned within 30 days, 0 = no"
+hospital_visits,temperature_c,Number,Body temperature in degrees Celsius
+hospital_visits,systolic_bp,Number,Systolic blood pressure in mmHg
+hospital_visits,fasting_glucose_mgdl,Number,Fasting blood glucose in mg/dL
+hospital_visits,preventive_checkup_last_12m,Text,Yes/No: patient had a preventive check-up in the 12 months before the visit
+dim_patients,patient_id,Number (PK),Unique patient ID (1001-2200)
+dim_patients,gender,Text,Male/Female (inconsistent spellings included)
+dim_patients,age,Number,Age in years (a few invalid values like 199)
+dim_patients,state_of_residence,Text,State of residence (inconsistent casing included)
+dim_patients,residence_type,Text,"Urban, Peri-urban or Rural"
+dim_patients,occupation_group,Text,Occupation or life stage
+dim_patients,insurance_type,Text,"NHIA, Private HMO or Out-of-pocket"
+dim_patients,smoking_status,Text,"Never, Former or Current"
+dim_patients,alcohol_use,Text,"None, Occasional or Regular"
+dim_patients,bmi,Number,Body mass index (a few extreme values)
+dim_patients,uses_mosquito_net,Text,Yes/No: sleeps under a mosquito net
+dim_patients,safe_water_access,Text,Yes/No: access to safe drinking water
+dim_patients,vaccination_status,Text,"Complete, Partial or None"
+dim_patients,registration_date,Date,Date patient was first registered at the hospital
+dim_diseases,disease_id,Number (PK),Unique disease ID (101-116)
+dim_diseases,disease_name,Text,Name of the disease
+dim_diseases,disease_category,Text,Type of disease
+dim_diseases,icd10_code,Text,ICD-10 classification code (letters are part of the standard code)
+dim_diseases,is_preventable,Text,"Yes, Partly or No"
+dim_diseases,prevention_measure,Text,Main ways to prevent or reduce the disease
+dim_departments,department_id,Number (PK),Unique department ID (11-18)
+dim_departments,department_name,Text,Department name
+dim_departments,department_type,Text,"Clinical, Emergency, Specialist or Surgical"
+dim_departments,bed_capacity,Number,Number of beds

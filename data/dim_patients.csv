@@ -1,0 +1,1201 @@
+﻿patient_id,gender,age,state_of_residence,residence_type,occupation_group,insurance_type,smoking_status,alcohol_use,bmi,uses_mosquito_net,safe_water_access,vaccination_status,registration_date
+1001,Female,55,Ogun,Urban,Trader,NHIA,Never,Occasional,,No,,Complete,2022-01-04
+1002,Female,30,Ogun,Urban,Farmer,Out-of-pocket,Never,Occasional,27.5,Yes,Yes,Complete,2023-09-17
+1003,Female,45,Ogun,Urban,Farmer,Out-of-pocket,Never,None,31.8,No,Yes,Complete,2023-08-24
+1004,Female,59,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,None,22.0,Yes,,Complete,2022-07-17
+1005,Male,5,Ogun,Rural,Student/Child,Private HMO,Never,None,13.2,No,Yes,None,2022-11-05
+1006,Female,71,Ogun,Peri-urban,Trader,Out-of-pocket,Never,None,25.6,Yes,No,Complete,2022-06-18
+1007,Female,51,Ogun,Urban,Student,Out-of-pocket,Never,Occasional,25.3,No,Yes,None,2024-05-01
+1008,Female,62,Oyo,Peri-urban,Housewife,Out-of-pocket,Never,None,24.5,No,Yes,Complete,2023-03-29
+1009,Female,6,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,19.6,Yes,Yes,None,2022-11-17
+1010,Female,31,Oyo,Peri-urban,Unemployed,NHIA,Never,None,31.7,No,Yes,Partial,2022-10-10
+1011,Male,28,Lagos,Peri-urban,Housewife,NHIA,Never,None,23.6,No,Yes,None,2022-09-24
+1012,female,85,LAGOS,Peri-urban,Farmer,Out-of-pocket,Never,None,32.9,Yes,Yes,Complete,2023-01-25
+1013,Male,53,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,Occasional,25.6,No,Yes,Partial,2022-02-23
+1014,Male,53,Ogun,Rural,Student,Private HMO,Never,Occasional,28.9,No,No,Complete,2023-01-03
+1015,Male,33,Ogun,Urban,Trader,Out-of-pocket,Never,Regular,28.4,No,Yes,Complete,2023-03-24
+1016,Male,7,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,11.0,Yes,Yes,Partial,2023-11-17
+1017,Female,16,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,16.8,No,Yes,Complete,2022-03-12
+1018,Female,3,Oyo,Peri-urban,Infant/Toddler,Out-of-pocket,,None,22.1,Yes,Yes,Complete,2021-12-15
+1019,Female,53,Lagos,Peri-urban,Farmer,Out-of-pocket,Never,Occasional,,No,Yes,None,2022-08-25
+1020,Male,63,Osun,Peri-urban,Unemployed,Out-of-pocket,Never,Regular,30.2,Yes,Yes,Complete,2022-03-25
+1021,Male,53,Other,Peri-urban,Unemployed,Out-of-pocket,Former,Occasional,29.1,Yes,No,Partial,2022-08-15
+1022,FEMALE,20,Ondo,Urban,Student,Out-of-pocket,Current,None,27.1,Yes,Yes,Complete,2022-08-03
+1023,Female,73,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,Occasional,26.5,No,Yes,Complete,2023-09-28
+1024,Male,89,Oyo,Peri-urban,Teacher,Private HMO,Never,None,28.3,Yes,No,Complete,2022-08-09
+1025,Male,52,Oyo,Urban,Housewife,Out-of-pocket,Former,None,29.5,No,No,Complete,2024-05-10
+1026,Male,8,Oyo,Urban,Student/Child,NHIA,Never,None,20.0,No,Yes,None,2023-05-30
+1027,Male,34,Ogun,Urban,Housewife,Out-of-pocket,Former,Occasional,26.8,No,Yes,None,2022-08-28
+1028,Male,5,Ogun,Urban,Student/Child,NHIA,Never,None,14.9,No,Yes,Complete,2022-02-20
+1029,Male,11,Osun,Peri-urban,Student/Child,Out-of-pocket,Never,None,,Yes,Yes,Complete,2024-10-30
+1030,Female,52,Ogun,Rural,Teacher,NHIA,Never,Regular,32.2,No,Yes,None,2023-03-13
+1031,Female,48,Ogun,Peri-urban,Teacher,Out-of-pocket,,None,21.7,No,Yes,Complete,2023-01-07
+1032,Male,84,Ogun,Urban,Trader,Out-of-pocket,Former,None,18.2,No,No,Complete,2023-06-24
+1033,Male,15,Ogun,Peri-urban,Student/Child,NHIA,Never,None,12.1,Yes,Yes,Complete,2022-09-28
+1034,Female,34,Ogun,Peri-urban,Driver,Out-of-pocket,,Occasional,18.1,No,Yes,Partial,2023-08-12
+1035,Male,39,Other,Urban,Housewife,Out-of-pocket,Former,None,15.5,No,Yes,Complete,2024-05-10
+1036,Female,8,Oyo,Rural,Student/Child,Out-of-pocket,Never,None,16.8,No,No,Complete,2024-03-22
+1037,Male,9,Ondo,Urban,Student/Child,Private HMO,Never,None,18.1,Yes,Yes,None,2024-10-27
+1038,Female,27,Ogun,Urban,Civil servant,Out-of-pocket,Never,None,28.0,Yes,No,None,2023-02-15
+1039,Male,12,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,15.2,No,Yes,Partial,2023-11-18
+1040,Female,63,Ogun State,Urban,Artisan,Out-of-pocket,Never,Occasional,18.3,Yes,Yes,Partial,2024-05-14
+1041,Female,33,Ogun,Rural,Civil servant,Out-of-pocket,Never,None,,Yes,No,None,2024-01-24
+1042,Female,43,Ogun,Urban,Artisan,Private HMO,Never,None,24.1,No,Yes,Partial,2022-07-01
+1043,Male,42,Lagos,Urban,Farmer,NHIA,Never,None,18.9,No,Yes,Partial,2025-05-17
+1044,Female,27,Other,Urban,Artisan,Out-of-pocket,Never,None,27.1,Yes,Yes,Complete,2023-02-10
+1045,Female,58,Ogun,Urban,Artisan,NHIA,Never,None,23.1,Yes,No,Complete,2022-07-10
+1046,Male,59,Ogun,Urban,Student,Private HMO,Former,None,26.5,Yes,Yes,None,2022-06-24
+1047,Female,31,Ogun,Urban,Teacher,Out-of-pocket,Never,Occasional,26.3,No,Yes,Partial,2024-05-27
+1048,Female,30,Ogun,Peri-urban,Artisan,Private HMO,Never,None,27.5,Yes,Yes,Complete,2022-07-28
+1049,Female,43,Ogun,Urban,Student,NHIA,Current,Occasional,28.1,Yes,Yes,Partial,2022-02-08
+1050,Male,2,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,16.3,No,Yes,None,2022-09-16
+1051,Female,12,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,15.3,No,Yes,Complete,2022-11-01
+1052,Female,13,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,17.6,Yes,No,Partial,2021-12-25
+1053,Female,42,Oyo,Rural,Driver,Out-of-pocket,Never,None,12.9,No,No,Complete,2022-12-17
+1054,Female,41,Ogun,Urban,Trader,Out-of-pocket,Never,None,28.9,Yes,Yes,Partial,2024-03-28
+1055,Female,41,Ogun,Urban,Civil servant,Private HMO,Never,Occasional,26.3,No,Yes,None,2023-01-13
+1056,Female,57,Ogun,Rural,Civil servant,Out-of-pocket,Never,None,28.4,No,No,None,2023-01-30
+1057,Female,27,Ogun,Peri-urban,Teacher,NHIA,Never,None,18.8,No,Yes,None,2022-06-06
+1058,Female,38,Ogun,Peri-urban,Artisan,Private HMO,Current,None,23.9,Yes,No,Partial,2022-04-01
+1059,Male,7,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,17.4,Yes,Yes,Complete,2025-01-04
+1060,Female,0,Ondo,Urban,Infant/Toddler,Out-of-pocket,Never,None,22.5,No,No,Partial,2023-03-21
+1061,F,41,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,None,18.2,No,Yes,Complete,2022-11-19
+1062,Male,26,Ogun,Rural,Civil servant,NHIA,Current,None,20.7,Yes,Yes,Partial,2024-05-31
+1063,Male,39,Ogun,Urban,Trader,NHIA,Never,Occasional,28.3,Yes,No,Complete,2023-01-17
+1064,Male,57,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,None,22.2,No,No,Complete,2025-04-11
+1065,Female,61,Ogun,Peri-urban,Driver,Out-of-pocket,Never,Occasional,20.7,Yes,No,Complete,2024-07-23
+1066,Female,26,Oyo,Urban,Artisan,Out-of-pocket,Never,Occasional,30.2,Yes,Yes,Complete,2023-06-02
+1067,Female,29,Ogun,Urban,Unemployed,NHIA,Never,None,30.4,Yes,Yes,Complete,2024-10-31
+1068,Female,19,Ogun,Urban,Farmer,NHIA,Never,None,29.3,No,Yes,Complete,2025-11-02
+1069,Female,0,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,15.3,Yes,Yes,Complete,2023-03-03
+1070,Male,,Ogun State,Peri-urban,Unemployed,Out-of-pocket,Never,Occasional,24.3,,No,Complete,2022-08-05
+1071,Female,13,Ondo,Urban,Student/Child,NHIA,Never,None,18.8,No,Yes,None,2022-11-20
+1072,Male,17,Ogun,Urban,Student/Child,NHIA,Never,None,21.1,Yes,Yes,Complete,2022-02-16
+1073,F,41,ogun state,Peri-urban,Housewife,Private HMO,,None,26.4,Yes,Yes,None,2022-10-09
+1074,Female,3,Ogun,Peri-urban,Infant/Toddler,NHIA,Never,None,17.7,No,Yes,Complete,2022-07-20
+1075,Male,1,Lagos,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,11.3,Yes,No,None,2024-01-22
+1076,Male,25,Ogun,Peri-urban,Unemployed,NHIA,Never,None,28.6,Yes,No,Partial,2022-08-05
+1077,Female,24,Ogun,Urban,Teacher,Out-of-pocket,Never,None,31.7,No,Yes,None,2022-09-16
+1078,Male,50,Ogun,Peri-urban,Student,Out-of-pocket,Never,Occasional,27.6,No,Yes,None,2023-11-16
+1079,Female,28,Ogun,Urban,Farmer,Out-of-pocket,Never,Occasional,34.8,No,Yes,Partial,2023-04-11
+1080,Female,58,Oyo,Urban,Teacher,Out-of-pocket,Never,Occasional,21.8,Yes,Yes,Complete,2023-10-10
+1081,Male,49,Ogun,Urban,Housewife,Private HMO,Never,Occasional,,No,No,Complete,2023-02-14
+1082,Female,15,Ogun,Peri-urban,Student/Child,NHIA,Never,None,17.1,Yes,Yes,Complete,2024-08-31
+1083,Female,52,Ogun,Peri-urban,Trader,Out-of-pocket,Never,None,,No,No,None,2023-02-02
+1084,Female,4,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,,No,Yes,None,2022-01-01
+1085,Female,5,Ogun State,Rural,Student/Child,NHIA,Never,None,16.2,Yes,Yes,Complete,2022-10-26
+1086,Female,5,Lagos,Rural,Student/Child,Out-of-pocket,Never,None,17.3,,Yes,Partial,2023-02-23
+1087,Female,57,Ogun,Urban,Driver,Private HMO,Never,Regular,17.7,Yes,Yes,Complete,2022-08-24
+1088,Male,38,Ogun,Peri-urban,Teacher,NHIA,Current,Occasional,23.2,No,Yes,Partial,2022-02-09
+1089,Male,7,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,20.7,Yes,Yes,Partial,2024-02-18
+1090,Female,19,Lagos,Rural,Student,Out-of-pocket,Never,Occasional,,Yes,Yes,Complete,2023-12-03
+1091,Female,5,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,14.7,Yes,Yes,None,2023-08-09
+1092,Male,54,Ogun,Urban,Housewife,Out-of-pocket,Former,None,29.0,No,Yes,Complete,2023-02-12
+1093,Female,19,Ogun,Urban,Artisan,NHIA,Never,None,17.1,Yes,Yes,Partial,2025-09-16
+1094,Male,23,ogun state,Urban,Teacher,NHIA,Never,None,28.7,Yes,Yes,Partial,2023-04-28
+1095,MALE,24,Other,Peri-urban,Trader,Out-of-pocket,Never,Occasional,26.1,Yes,No,Complete,2022-10-19
+1096,Female,50,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,None,25.0,Yes,No,Complete,2022-12-06
+1097,Female,22,Ogun,Urban,Teacher,Out-of-pocket,Never,None,25.4,No,No,Complete,2022-11-01
+1098,Female,13,Ogun,Peri-urban,Student/Child,NHIA,,None,19.9,Yes,No,Partial,2024-03-09
+1099,Female,0,Ogun,Rural,Infant/Toddler,Out-of-pocket,,None,21.7,No,No,None,2023-07-23
+1100,Female,71,Ogun,Peri-urban,Unemployed,Out-of-pocket,Former,None,24.6,Yes,No,Complete,2022-07-21
+1101,Male,70,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,None,31.7,No,No,Complete,2023-10-18
+1102,Female,56,Ogun,Urban,Student,Out-of-pocket,Never,None,21.8,,Yes,Complete,2024-12-29
+1103,Male,21,Oyo,Urban,Student,Out-of-pocket,Never,None,20.1,No,Yes,Complete,2023-09-24
+1104,Male,67,Oyo,Rural,Student,Out-of-pocket,Never,Occasional,25.2,No,Yes,Complete,2022-07-29
+1105,Female,44,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,Regular,19.6,No,Yes,Partial,2023-03-20
+1106,Female,56,Other,Peri-urban,Teacher,NHIA,Never,None,16.5,Yes,No,Complete,2022-05-21
+1107,Female,18,Other,Rural,Farmer,Out-of-pocket,Never,None,23.7,Yes,No,None,2023-06-02
+1108,Male,33,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,33.0,,Yes,Complete,2022-01-06
+1109,Female,6,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,15.6,Yes,Yes,Partial,2023-07-14
+1110,Male,81,Ogun,Urban,Student,Out-of-pocket,Never,None,26.4,Yes,Yes,Complete,2022-05-18
+1111,Male,23,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,14.4,No,No,Complete,2025-01-16
+1112,Male,12,OGUN,Peri-urban,Student/Child,NHIA,Never,None,18.4,No,No,Complete,2023-02-12
+1113,Male,35,Ogun,Urban,Civil servant,Out-of-pocket,Never,Occasional,26.0,No,Yes,Partial,2024-04-09
+1114,Male,20,Other,Rural,Student,Out-of-pocket,Current,None,22.0,Yes,No,None,2025-03-22
+1115,Male,1,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,19.6,Yes,Yes,Complete,2022-12-08
+1116,Male,42,Lagos,Rural,Housewife,Out-of-pocket,Current,None,26.4,No,No,Complete,2023-01-17
+1117,Male,42,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,Regular,20.0,Yes,No,Partial,2022-01-25
+1118,Male,46,Ogun,Peri-urban,Driver,NHIA,Never,None,27.2,No,Yes,Complete,2022-06-30
+1119,Male,32,Oyo,Rural,Farmer,Out-of-pocket,Current,None,31.7,Yes,No,None,2023-02-07
+1120,Female,53,Ogun,Urban,Trader,Out-of-pocket,Never,Occasional,,Yes,Yes,Complete,2024-05-29
+1121,Male,30,Ogun,Urban,Driver,Out-of-pocket,Former,None,21.0,Yes,No,None,2022-06-22
+1122,Female,61,Ogun,Urban,Teacher,Out-of-pocket,Former,None,24.6,,Yes,Partial,2022-08-28
+1123,Male,3,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,17.0,Yes,No,Complete,2023-11-03
+1124,female,39,Ogun,Rural,Teacher,Out-of-pocket,,None,19.1,No,Yes,Partial,2022-05-16
+1125,Male,0,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,15.6,Yes,No,Complete,2023-12-18
+1126,Male,39,Ogun,Urban,Student,NHIA,Never,Occasional,,No,Yes,Partial,2024-10-07
+1127,Male,17,Ogun,Urban,Student/Child,NHIA,Never,None,19.0,Yes,Yes,None,2023-10-19
+1128,Female,14,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,20.1,No,No,Partial,2024-12-12
+1129,Male,1,Ogun,Peri-urban,Infant/Toddler,NHIA,Never,None,13.9,No,Yes,Complete,2022-11-27
+1130,Male,30,Ogun,Urban,Unemployed,Out-of-pocket,Current,Occasional,33.4,Yes,Yes,Complete,2025-10-14
+1131,Male,13,Ogun,Peri-urban,Student/Child,Private HMO,Never,None,15.0,Yes,No,Complete,2022-08-14
+1132,Male,77,Ogun,Peri-urban,Trader,Out-of-pocket,Current,None,28.0,No,Yes,Partial,2023-10-01
+1133,Male,25,Lagos,Peri-urban,Housewife,NHIA,Never,None,34.5,No,Yes,Partial,2023-04-01
+1134,Male,38,Ogun,Urban,Civil servant,NHIA,Never,Occasional,29.1,Yes,Yes,Complete,2022-12-09
+1135,Female,23,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,None,18.6,Yes,Yes,Partial,2022-09-23
+1136,Male,14,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,14.6,No,No,Partial,2024-10-03
+1137,Female,68,Other,Urban,Farmer,NHIA,Never,None,21.6,No,Yes,Partial,2022-08-09
+1138,Male,28,Ogun,Peri-urban,Housewife,Private HMO,Current,None,26.3,No,No,Complete,2023-05-21
+1139,Male,47,Ogun,Peri-urban,Driver,NHIA,Never,Occasional,26.7,No,Yes,Complete,2022-03-27
+1140,Female,7,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,18.0,No,Yes,Complete,2022-12-10
+1141,Female,20,Ogun,Rural,Civil servant,NHIA,Never,Occasional,21.0,,Yes,None,2023-03-13
+1142,Female,22,Ogun,Urban,Teacher,Out-of-pocket,Former,None,21.3,No,No,None,2023-10-04
+1143,Male,79,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,None,24.6,No,Yes,None,2023-01-21
+1144,Female,25,Ogun,Rural,Housewife,Out-of-pocket,Never,Occasional,35.8,No,No,Complete,2022-06-03
+1145,Female,21,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,None,20.6,No,Yes,Partial,2022-03-25
+1146,Male,39,Ogun,Rural,Trader,Private HMO,,Occasional,20.4,No,Yes,None,2022-11-14
+1147,Female,26,Lagos,Peri-urban,Housewife,Out-of-pocket,Never,Occasional,19.6,No,Yes,Complete,2023-05-30
+1148,Male,39,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,None,28.8,Yes,No,Complete,2022-11-18
+1149,Female,37,Ondo,Peri-urban,Teacher,Private HMO,Never,None,25.3,Yes,No,Complete,2024-06-11
+1150,Female,1,Lagos,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,,No,No,Partial,2022-12-29
+1151,Female,48,Lagos,Urban,Civil servant,Out-of-pocket,Never,None,23.6,No,Yes,Complete,2022-08-11
+1152,Female,89,Lagos,Peri-urban,Driver,Out-of-pocket,Never,Occasional,21.4,No,Yes,Complete,2022-09-07
+1153,Female,3,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,22.6,Yes,Yes,Complete,2024-07-24
+1154,Male,21,Ogun,Rural,Farmer,NHIA,Former,None,39.5,No,No,Partial,2022-09-04
+1155,Female,14,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,20.1,Yes,Yes,None,2023-03-30
+1156,Female,44,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,25.0,Yes,Yes,Partial,2023-01-05
+1157,Female,30,Ogun,Rural,Student,Out-of-pocket,Never,None,22.0,No,Yes,None,2023-06-14
+1158,Female,49,Ogun,Urban,Unemployed,Private HMO,Never,Regular,18.5,Yes,Yes,Partial,2022-10-03
+1159,Male,62,Ogun,Urban,Student,NHIA,Never,Occasional,29.3,No,Yes,None,2023-11-28
+1160,Female,63,Osun,Peri-urban,Driver,Out-of-pocket,Never,Occasional,29.0,No,Yes,Complete,2022-11-12
+1161,Male,8,ogun state,Urban,Student/Child,NHIA,Never,None,21.1,No,Yes,None,2023-04-07
+1162,Female,70,Ogun,Urban,Driver,Private HMO,Never,None,31.8,Yes,No,None,2024-09-11
+1163,Female,10,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,14.1,No,Yes,Partial,2022-05-11
+1164,Female,6,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,17.9,Yes,Yes,Complete,2025-04-30
+1165,Female,25,Ondo,Urban,Driver,NHIA,,None,27.0,No,Yes,Complete,2023-03-23
+1166,Male,25,Ogun State,Urban,Artisan,Out-of-pocket,Never,None,24.6,No,Yes,Complete,2022-05-18
+1167,Female,45,Ogun,Urban,Driver,Out-of-pocket,Never,None,,No,,Complete,2024-01-22
+1168,Female,48,Ogun,Urban,Artisan,Out-of-pocket,Never,Occasional,24.7,No,Yes,Complete,2022-06-17
+1169,Male,35,Ogun,Urban,Artisan,NHIA,Never,None,29.9,Yes,Yes,Complete,2022-04-27
+1170,Male,85,Ogun,Peri-urban,Housewife,NHIA,Current,Occasional,22.9,Yes,No,Complete,2023-02-07
+1171,Male,25,Other,Peri-urban,Artisan,Out-of-pocket,Never,Occasional,27.8,No,Yes,None,2023-01-10
+1172,Male,23,Ogun,Urban,Housewife,NHIA,Never,Regular,,Yes,Yes,Partial,2023-07-07
+1173,Male,28,Ogun,Urban,Farmer,Out-of-pocket,Never,None,29.6,No,Yes,None,2023-04-20
+1174,Male,70,Ogun,Rural,Teacher,NHIA,Never,Regular,27.1,Yes,No,Complete,2022-10-18
+1175,Male,11,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,16.5,No,No,Complete,2024-07-05
+1176,Female,4,Other,Urban,Infant/Toddler,Out-of-pocket,Never,None,17.1,No,No,Complete,2024-05-10
+1177,Male,28,Lagos,Peri-urban,Civil servant,Out-of-pocket,Never,None,30.3,,Yes,None,2024-07-25
+1178,Female,79,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,19.0,No,No,Complete,2024-05-03
+1179,Male,86,Ogun,Rural,Teacher,Out-of-pocket,Never,Occasional,19.9,No,No,Partial,2025-05-21
+1180,Male,55,Ogun,Rural,Artisan,Out-of-pocket,,Occasional,25.1,Yes,Yes,Complete,2023-08-23
+1181,Female,75,Ogun,Rural,Artisan,Out-of-pocket,Never,None,36.6,No,No,Complete,2023-01-27
+1182,Male,88,Ogun,Urban,Farmer,Out-of-pocket,Never,Occasional,22.0,No,Yes,Complete,2022-07-23
+1183,Male,17,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,12.0,Yes,Yes,Complete,2025-07-22
+1184,Female,33,Ogun,Urban,Civil servant,Out-of-pocket,Current,None,26.9,Yes,Yes,Complete,2024-09-22
+1185,Female,44,Ogun,Urban,Artisan,Out-of-pocket,Never,Occasional,22.4,Yes,Yes,None,2023-01-16
+1186,Male,41,Lagos,Urban,Teacher,NHIA,Never,Regular,26.3,No,Yes,Complete,2024-05-08
+1187,Male,19,Lagos,Peri-urban,Teacher,Out-of-pocket,Never,Occasional,23.2,No,No,Complete,2022-07-18
+1188,Female,4,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,16.8,Yes,Yes,Complete,2022-12-18
+1189,Female,63,Ogun,Rural,Student,Out-of-pocket,Never,None,16.9,Yes,Yes,None,2024-05-04
+1190,Male,22,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,25.4,Yes,Yes,Partial,2023-08-23
+1191,Female,89,Oyo,Urban,Unemployed,Out-of-pocket,Never,None,30.2,No,Yes,Partial,2022-07-13
+1192,Female,5,ogun state,Rural,Student/Child,Out-of-pocket,Never,None,12.9,Yes,Yes,Complete,2022-07-23
+1193,Female,7,Ogun,Peri-urban,Student/Child,NHIA,Never,None,21.0,Yes,Yes,None,2022-09-23
+1194,Female,53,Ogun,Urban,Driver,Out-of-pocket,Never,Occasional,28.5,Yes,Yes,Complete,2022-11-11
+1195,Male,4,Ogun,Peri-urban,Infant/Toddler,NHIA,Never,None,15.5,No,,Partial,2024-01-21
+1196,Male,2,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,,Yes,Yes,None,2022-09-21
+1197,Male,32,Lagos,Urban,Unemployed,NHIA,Never,None,23.0,Yes,,Complete,2022-08-21
+1198,Male,60,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,None,17.9,Yes,Yes,Complete,2023-09-25
+1199,FEMALE,14,ogun state,Urban,Student/Child,Private HMO,Never,None,20.2,Yes,Yes,Complete,2022-09-02
+1200,Female,16,Other,Peri-urban,Student/Child,Out-of-pocket,Never,None,20.0,Yes,Yes,Complete,2024-06-30
+1201,FEMALE,44,Ogun,Urban,Artisan,Out-of-pocket,Never,Occasional,34.4,No,Yes,Complete,2023-02-14
+1202,Female,90,Ogun,Peri-urban,Student,Out-of-pocket,Former,None,28.2,Yes,Yes,Complete,2023-10-11
+1203,Female,35,Ogun,Peri-urban,Driver,Private HMO,Never,None,21.0,No,Yes,Complete,2023-11-16
+1204,Female,8,Ogun,Urban,Student/Child,NHIA,Never,None,,No,Yes,Partial,2025-02-14
+1205,Female,11,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,,No,Yes,Complete,2023-09-07
+1206,Female,11,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,,Yes,Yes,Partial,2024-04-02
+1207,Male,7,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,18.3,No,No,Complete,2022-06-12
+1208,Male,60,Ogun,Peri-urban,Student,Out-of-pocket,Never,None,28.3,No,Yes,Complete,2025-11-24
+1209,Male,7,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,19.0,Yes,Yes,Complete,2022-04-14
+1210,Male,30,Oyo,Urban,Student,Out-of-pocket,Never,None,29.2,No,Yes,None,2023-10-14
+1211,Male,61,Ogun,Urban,Teacher,Out-of-pocket,Never,None,17.2,Yes,Yes,Complete,2023-06-23
+1212,Female,26,Lagos,Peri-urban,Student,Out-of-pocket,Never,None,33.8,No,No,Partial,2024-06-17
+1213,Male,2,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,20.8,No,Yes,None,2023-09-07
+1214,Female,63,Ogun,Peri-urban,Trader,Out-of-pocket,Never,Occasional,29.6,No,No,Partial,2022-12-05
+1215,Female,56,Ogun,Urban,Teacher,NHIA,Never,Occasional,24.1,Yes,Yes,Complete,2022-04-13
+1216,Female,63,Ogun,Urban,Teacher,Private HMO,Never,None,24.9,No,Yes,Complete,2023-08-18
+1217,Female,14,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,22.6,No,Yes,Partial,2022-11-13
+1218,Female,0,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,17.5,No,Yes,Partial,2023-10-01
+1219,Male,65,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,None,27.9,Yes,Yes,Partial,2022-06-10
+1220,Male,37,Ogun State,Urban,Farmer,Out-of-pocket,Former,None,31.0,No,Yes,Partial,2023-09-30
+1221,M,18,Ogun,Rural,Civil servant,NHIA,Never,Occasional,32.8,Yes,No,Complete,2024-03-21
+1222,M,15,Ogun,Rural,Student/Child,Private HMO,Never,None,12.5,No,Yes,Partial,2022-07-13
+1223,Female,57,Ogun,Rural,Unemployed,Out-of-pocket,Never,None,34.4,No,,Partial,2023-01-09
+1224,Female,71,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,Occasional,,Yes,Yes,None,2023-03-25
+1225,Male,29,Ogun,Peri-urban,Artisan,Private HMO,Never,Occasional,31.1,Yes,Yes,Partial,2023-08-24
+1226,Male,84,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,None,27.7,No,No,Complete,2024-06-24
+1227,Female,14,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,13.3,Yes,No,Partial,2022-04-22
+1228,Female,28,Ogun,Urban,Unemployed,Out-of-pocket,Never,Regular,26.4,Yes,No,Partial,2022-03-16
+1229,Male,57,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,None,28.1,Yes,Yes,Complete,2023-05-09
+1230,Male,0,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,22.2,Yes,Yes,Complete,2022-06-08
+1231,Female,14,Ondo,Urban,Student/Child,Out-of-pocket,Never,None,15.1,Yes,Yes,Complete,2022-12-08
+1232,Male,20,Ogun,Rural,Artisan,Out-of-pocket,Never,None,30.0,Yes,No,Complete,2022-07-31
+1233,Female,69,Lagos,Urban,Teacher,Out-of-pocket,Never,None,25.4,Yes,No,Partial,2024-04-16
+1234,Female,31,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,11.0,Yes,No,Complete,2023-02-21
+1235,Female,85,Ogun,Peri-urban,Trader,NHIA,Never,None,34.2,No,Yes,Partial,2022-05-06
+1236,Female,45,Ogun,Urban,Housewife,Out-of-pocket,Never,None,24.0,Yes,Yes,Complete,2022-10-30
+1237,Male,19,Ogun,Rural,Trader,Out-of-pocket,Never,Occasional,,Yes,Yes,None,2022-04-17
+1238,Female,53,Ogun,Urban,Student,Out-of-pocket,Never,Occasional,19.7,No,Yes,Partial,2022-09-30
+1239,Male,2,Oyo,Rural,Infant/Toddler,NHIA,Never,None,16.9,No,Yes,Partial,2024-12-02
+1240,Female,12,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,21.1,Yes,No,Complete,2023-05-28
+1241,Male,199,Ogun,Urban,Artisan,NHIA,Never,Occasional,21.7,No,Yes,None,2022-04-19
+1242,Male,44,Ogun,Urban,Trader,Out-of-pocket,Never,None,22.0,Yes,No,Complete,2025-06-28
+1243,Male,3,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,21.1,No,Yes,Partial,2024-01-21
+1244,Male,22,Lagos,Urban,Trader,Out-of-pocket,Never,Occasional,36.1,Yes,Yes,Complete,2022-05-17
+1245,Male,60,Ogun,Urban,Student,Out-of-pocket,Never,Occasional,29.8,Yes,Yes,Complete,2023-11-06
+1246,Female,49,Ogun,Rural,Farmer,NHIA,Never,None,31.3,No,Yes,Partial,2022-02-23
+1247,Male,59,Osun,Urban,Housewife,Out-of-pocket,Current,Occasional,23.5,Yes,Yes,Complete,2022-01-28
+1248,Male,23,Other,Rural,Housewife,Out-of-pocket,Never,None,26.0,,No,Complete,2022-04-01
+1249,Female,33,Ogun,Urban,Teacher,Out-of-pocket,Never,None,27.7,Yes,Yes,Complete,2022-08-06
+1250,Female,20,Ogun,Rural,Driver,Out-of-pocket,Never,Occasional,22.1,No,No,Complete,2022-09-03
+1251,Female,50,Oyo,Urban,Student,Out-of-pocket,Never,None,23.3,No,Yes,None,2022-07-25
+1252,Female,43,Ogun,Urban,Farmer,Out-of-pocket,Never,None,29.9,Yes,No,Partial,2024-02-24
+1253,Female,17,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,16.2,Yes,No,Complete,2021-12-11
+1254,Female,5,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,21.5,No,Yes,Partial,2022-09-23
+1255,Male,12,Ondo,Rural,Student/Child,Out-of-pocket,Never,None,19.3,No,No,Partial,2023-06-28
+1256,Female,62,Ondo,Urban,Farmer,Out-of-pocket,Never,Occasional,,Yes,No,Partial,2023-07-04
+1257,Male,63,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,None,18.0,Yes,Yes,Partial,2023-06-18
+1258,Female,4,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,20.5,Yes,Yes,Complete,2022-06-04
+1259,Male,10,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,20.1,Yes,Yes,Complete,2023-04-13
+1260,Female,25,Ogun,Urban,Farmer,Out-of-pocket,Never,Regular,24.1,No,No,Partial,2022-11-07
+1261,Female,6,Ondo,Urban,Student/Child,Out-of-pocket,Never,None,20.0,No,Yes,Partial,2023-07-15
+1262,Female,55,Ogun,Urban,Artisan,Private HMO,Never,None,27.7,Yes,Yes,Partial,2024-04-14
+1263,Male,21,Ogun,Urban,Trader,Out-of-pocket,Never,None,26.8,No,Yes,Complete,2024-11-21
+1264,Female,7,Lagos,Urban,Student/Child,Out-of-pocket,,None,20.3,Yes,Yes,None,2023-07-22
+1265,Male,79,Ogun,Rural,Farmer,Out-of-pocket,Never,Occasional,,No,No,Complete,2023-12-03
+1266,Female,8,Oyo,Peri-urban,Student/Child,NHIA,Never,None,,Yes,Yes,Partial,2022-08-21
+1267,Male,28,Ogun,Peri-urban,Civil servant,NHIA,Never,Occasional,33.7,No,Yes,Complete,2024-02-29
+1268,Female,14,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,18.9,No,Yes,Partial,2022-07-20
+1269,Male,1,Ogun,Urban,Infant/Toddler,NHIA,Never,None,14.9,No,No,None,2024-01-29
+1270,Female,14,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,22.6,No,Yes,Complete,2022-08-17
+1271,Female,11,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,17.8,No,Yes,Partial,2024-10-05
+1272,Female,12,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,,Yes,Yes,Partial,2023-04-12
+1273,Female,12,Ogun,Peri-urban,Student/Child,Private HMO,Never,None,16.2,No,No,Complete,2024-09-26
+1274,Female,26,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,Occasional,32.7,No,Yes,Complete,2023-06-06
+1275,Male,43,Ogun,Rural,Housewife,Out-of-pocket,Never,None,27.9,No,No,Partial,2022-09-06
+1276,female,30,Lagos,Urban,Student,Out-of-pocket,Never,None,37.8,Yes,,Complete,2023-01-29
+1277,Female,32,Ogun,Peri-urban,Trader,NHIA,Never,None,22.3,No,Yes,Complete,2023-05-05
+1278,Male,21,Ogun,Urban,Artisan,Private HMO,Never,Regular,36.5,Yes,Yes,None,2022-09-11
+1279,Female,60,Lagos,Urban,Driver,Out-of-pocket,Never,None,29.5,Yes,Yes,Partial,2022-11-03
+1280,Female,52,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,None,32.5,Yes,Yes,Partial,2023-05-27
+1281,Male,1,Lagos,Urban,Infant/Toddler,NHIA,Never,None,,No,Yes,Partial,2024-10-27
+1282,Male,1,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,17.9,No,No,Complete,2023-03-15
+1283,Male,5,Ogun,Urban,Student/Child,NHIA,Never,None,18.6,No,Yes,Partial,2023-03-28
+1284,Female,12,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,19.2,Yes,Yes,Complete,2023-03-11
+1285,Male,19,OYO,Rural,Unemployed,NHIA,Never,Occasional,24.7,No,Yes,Complete,2023-05-20
+1286,Female,25,Ogun,Urban,Teacher,Out-of-pocket,Never,Occasional,14.4,Yes,Yes,Partial,2024-10-16
+1287,Male,3,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,,No,No,None,2024-03-14
+1288,Male,19,Other,Urban,Trader,NHIA,Never,None,21.3,No,Yes,Complete,2022-06-08
+1289,Male,18,Ogun,Rural,Farmer,Out-of-pocket,Current,Occasional,24.4,Yes,Yes,None,2022-07-26
+1290,Female,14,Ondo,Urban,Student/Child,NHIA,Never,None,11.7,No,Yes,Partial,2024-03-22
+1291,Female,62,Lagos,Urban,Driver,Out-of-pocket,Never,None,34.4,,Yes,Complete,2024-08-31
+1292,Male,9,Osun,Peri-urban,Student/Child,NHIA,Never,None,17.0,Yes,Yes,Complete,2023-01-13
+1293,Female,65,Ondo,Urban,Trader,Private HMO,Never,None,28.4,No,Yes,Complete,2024-04-12
+1294,Female,6,Other,Urban,Student/Child,Out-of-pocket,Never,None,,No,Yes,Partial,2024-01-22
+1295,Male,51,Ogun,Rural,Driver,NHIA,Current,None,23.7,No,No,Complete,2023-06-11
+1296,Male,84,Lagos,Peri-urban,Student,Out-of-pocket,Current,Occasional,26.4,Yes,Yes,Complete,2022-10-05
+1297,FEMALE,68,Lagos,Peri-urban,Unemployed,NHIA,Never,Occasional,,No,Yes,Complete,2023-07-03
+1298,Female,47,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,None,18.5,No,Yes,None,2022-03-23
+1299,Female,63,Ogun,Rural,Civil servant,Out-of-pocket,Never,Occasional,20.1,No,No,Complete,2022-07-24
+1300,Female,47,Other,Rural,Artisan,Out-of-pocket,,Occasional,26.4,No,No,Complete,2023-02-14
+1301,female,53,Ogun,Peri-urban,Trader,NHIA,Never,None,26.0,,No,Complete,2022-07-31
+1302,Male,11,Ogun,Urban,Student/Child,NHIA,Never,None,16.1,No,Yes,Complete,2022-05-18
+1303,Male,27,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,21.4,Yes,Yes,Complete,2024-06-27
+1304,Female,15,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,16.4,No,Yes,Partial,2024-09-27
+1305,Female,42,Lagos,Rural,Unemployed,Out-of-pocket,Never,None,30.1,Yes,No,Partial,2024-05-11
+1306,Male,34,Ogun,Peri-urban,Housewife,NHIA,Former,None,25.1,Yes,No,Complete,2024-01-10
+1307,Male,32,Ogun,Urban,Driver,Private HMO,Never,None,33.9,Yes,No,None,2023-08-22
+1308,Male,63,Oyo,Urban,Unemployed,Out-of-pocket,Never,None,21.9,Yes,Yes,Complete,2022-05-23
+1309,Male,19,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,None,26.5,Yes,No,None,2024-03-20
+1310,Male,13,Lagos,Rural,Student/Child,Out-of-pocket,Never,None,14.4,Yes,No,Complete,2023-09-23
+1311,Female,20,Ogun,Urban,Housewife,Private HMO,Never,Occasional,28.6,Yes,Yes,None,2024-01-11
+1312,Female,39,Oyo,Peri-urban,Farmer,Private HMO,Never,None,21.4,Yes,No,None,2025-09-21
+1313,Male,14,Other,Peri-urban,Student/Child,Out-of-pocket,Never,None,15.1,No,No,None,2024-09-14
+1314,Female,,Ogun,Rural,Driver,Out-of-pocket,Never,None,16.7,No,No,Complete,2022-07-06
+1315,Female,34,Ogun,Urban,Civil servant,NHIA,Never,Occasional,34.4,No,Yes,Complete,2023-11-07
+1316,Female,16,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,20.2,No,No,None,2025-04-20
+1317,Female,16,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,14.4,No,Yes,Complete,2022-10-17
+1318,Male,51,Lagos,Peri-urban,Civil servant,Out-of-pocket,Never,Occasional,32.4,No,No,Complete,2023-10-24
+1319,Male,16,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,14.1,Yes,Yes,Complete,2022-02-20
+1320,Female,73,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,Regular,21.7,No,Yes,Complete,2023-12-20
+1321,Female,85,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,None,28.6,No,No,Complete,2022-06-20
+1322,Male,30,Ogun,Urban,Student,Out-of-pocket,Former,None,35.2,No,Yes,Complete,2022-08-01
+1323,Female,27,Oyo,Urban,Driver,Out-of-pocket,Never,Occasional,20.9,No,No,Partial,2022-06-19
+1324,Male,25,Ogun,Peri-urban,Driver,NHIA,Never,None,36.5,No,Yes,Complete,2023-08-03
+1325,Female,42,Ogun,Peri-urban,Driver,Out-of-pocket,Never,None,27.5,Yes,No,Complete,2024-09-11
+1326,Male,58,Ogun,Urban,Housewife,Out-of-pocket,Never,None,23.2,No,Yes,Complete,2022-12-16
+1327,Female,46,Oyo,Urban,Farmer,Out-of-pocket,Never,None,20.9,Yes,Yes,None,2022-10-24
+1328,Male,18,Ogun,Urban,Teacher,Out-of-pocket,Never,Occasional,24.3,No,Yes,Partial,2022-05-12
+1329,Female,56,Ogun,Rural,Farmer,Out-of-pocket,Never,Occasional,15.3,No,Yes,Partial,2023-07-31
+1330,Male,33,Ogun,Rural,Artisan,Out-of-pocket,Never,None,23.3,No,No,Partial,2023-11-30
+1331,Female,48,Ogun,Urban,Artisan,Out-of-pocket,Never,Occasional,24.1,Yes,No,Partial,2023-10-29
+1332,M,7,Other,Urban,Student/Child,Out-of-pocket,Never,None,17.6,Yes,No,Complete,2025-09-08
+1333,Female,51,Ogun,Urban,Housewife,Out-of-pocket,Never,Regular,29.4,No,Yes,Partial,2023-02-28
+1334,FEMALE,41,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,None,24.4,No,No,Complete,2022-11-15
+1335,Female,6,Lagos,Rural,Student/Child,Private HMO,Never,None,14.0,No,Yes,Partial,2024-07-28
+1336,Female,42,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,Regular,23.8,No,No,Complete,2022-10-23
+1337,Female,8,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,19.4,Yes,Yes,None,2025-10-31
+1338,Male,56,Ogun,Urban,Housewife,NHIA,Former,Occasional,25.9,Yes,Yes,Complete,2024-08-16
+1339,Female,7,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,15.4,Yes,Yes,Complete,2023-04-10
+1340,Female,81,Lagos,Rural,Housewife,Out-of-pocket,Never,Occasional,26.2,No,No,Partial,2022-12-27
+1341,FEMALE,2,Oyo,Peri-urban,Infant/Toddler,Private HMO,Never,None,13.6,Yes,No,Complete,2022-04-22
+1342,Female,91,Ondo,Peri-urban,Civil servant,Private HMO,Never,None,19.6,Yes,Yes,Complete,2022-10-20
+1343,Female,56,Ondo,Urban,Trader,Private HMO,Never,Regular,24.0,No,Yes,None,2023-04-04
+1344,Male,39,Ogun,Rural,Teacher,Out-of-pocket,Former,None,28.5,No,No,Partial,2025-03-07
+1345,FEMALE,56,Ogun,Urban,Teacher,Out-of-pocket,Never,None,,Yes,Yes,Partial,2022-04-06
+1346,Male,58,Ogun,Rural,Student,Out-of-pocket,Current,Regular,24.3,No,No,Complete,2023-07-18
+1347,Female,80,Other,Rural,Trader,Private HMO,Never,None,29.0,Yes,No,Complete,2023-08-04
+1348,Female,24,Lagos,Peri-urban,Teacher,NHIA,Never,None,20.4,No,No,Complete,2022-11-14
+1349,Male,39,Ogun,Rural,Civil servant,Out-of-pocket,Never,None,20.6,No,No,Partial,2022-07-27
+1350,Female,14,Ogun,Urban,Student/Child,NHIA,Never,None,20.1,No,No,Partial,2025-04-24
+1351,Female,43,Lagos,Peri-urban,Unemployed,Out-of-pocket,Never,Occasional,33.3,No,No,Complete,2022-12-21
+1352,Male,1,Ondo,Urban,Infant/Toddler,Out-of-pocket,Never,None,18.8,Yes,Yes,Complete,2024-04-19
+1353,Male,33,Lagos,Peri-urban,Trader,Out-of-pocket,Current,Occasional,24.1,No,No,Complete,2023-01-28
+1354,Male,26,Ogun,Urban,Trader,Out-of-pocket,Never,Occasional,33.5,Yes,No,Complete,2023-05-14
+1355,Female,29,Ogun,Urban,Housewife,Out-of-pocket,Never,Occasional,24.0,Yes,Yes,Complete,2022-12-09
+1356,Male,38,Ogun,Urban,Housewife,Out-of-pocket,Current,Occasional,37.1,No,Yes,Complete,2022-10-26
+1357,Male,63,Ogun,Urban,Farmer,Out-of-pocket,Never,Regular,22.8,No,Yes,Complete,2022-10-26
+1358,Male,43,Osun,Peri-urban,Farmer,NHIA,Never,None,20.2,Yes,Yes,Complete,2024-05-15
+1359,Female,17,Ogun,Peri-urban,Student/Child,Private HMO,Never,None,17.8,Yes,Yes,Complete,2023-04-25
+1360,Female,20,Ogun,Urban,Farmer,Out-of-pocket,Never,Occasional,24.2,No,Yes,Complete,2023-06-14
+1361,Female,81,Ogun,Rural,Student,Out-of-pocket,Never,None,21.3,Yes,No,None,2024-04-05
+1362,Female,6,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,17.5,No,Yes,Complete,2022-11-04
+1363,Male,5,Ogun,Urban,Student/Child,Private HMO,Never,None,14.9,No,No,Complete,2024-02-25
+1364,Female,0,Ogun,Urban,Infant/Toddler,Private HMO,Never,None,18.5,Yes,,Complete,2024-08-23
+1365,Female,48,Oyo,Peri-urban,Unemployed,Out-of-pocket,Never,Regular,23.1,Yes,No,Complete,2022-12-13
+1366,Female,36,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,None,,No,Yes,Complete,2022-03-20
+1367,Female,58,Ogun,Urban,Artisan,Out-of-pocket,Never,Occasional,30.8,Yes,Yes,Complete,2022-09-23
+1368,Female,44,Ogun,Peri-urban,Trader,Out-of-pocket,Never,Occasional,16.8,Yes,No,Complete,2022-10-27
+1369,Female,29,Ogun,Urban,Student,NHIA,Never,None,19.6,No,Yes,None,2022-07-18
+1370,Female,66,Lagos,Urban,Artisan,Out-of-pocket,Never,None,24.2,Yes,Yes,None,2024-07-27
+1371,Male,55,Ondo,Peri-urban,Civil servant,Out-of-pocket,Never,None,32.5,Yes,Yes,Complete,2022-04-15
+1372,Female,38,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,23.6,,Yes,Complete,2022-12-24
+1373,Female,18,Other,Rural,Farmer,Out-of-pocket,Never,None,27.7,No,No,None,2022-12-31
+1374,Female,21,Lagos,Urban,Student,Out-of-pocket,Former,Occasional,25.6,No,Yes,Complete,2022-10-25
+1375,Female,8,Ogun,Urban,Student/Child,NHIA,Never,None,17.6,Yes,No,None,2023-11-16
+1376,Female,4,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,20.3,Yes,Yes,Partial,2023-07-31
+1377,Female,68,Ogun,Urban,Student,Out-of-pocket,Current,None,29.3,Yes,Yes,Complete,2023-05-05
+1378,Female,39,Oyo,Urban,Trader,Out-of-pocket,Never,None,24.5,No,Yes,Complete,2023-07-19
+1379,Female,28,Ogun,Peri-urban,Student,Out-of-pocket,Never,None,30.3,,Yes,Complete,2022-08-27
+1380,Male,50,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,Regular,21.2,Yes,Yes,None,2023-08-12
+1381,Female,26,Lagos,Peri-urban,Housewife,Private HMO,Never,None,25.6,No,No,Complete,2024-10-17
+1382,Female,70,Oyo,Urban,Civil servant,Out-of-pocket,Never,None,25.0,No,Yes,Partial,2022-07-02
+1383,Male,55,Ogun,Urban,Artisan,Out-of-pocket,Never,Occasional,20.3,Yes,Yes,Complete,2023-08-31
+1384,Female,31,Lagos,Peri-urban,Trader,NHIA,Never,Occasional,18.8,Yes,Yes,None,2024-10-01
+1385,Female,36,Ogun,Urban,Artisan,Out-of-pocket,Never,Occasional,22.5,No,,Partial,2022-10-11
+1386,F,79,Oyo,Rural,Artisan,Out-of-pocket,Never,None,26.2,No,No,Complete,2022-07-09
+1387,Female,61,Ogun,Urban,Civil servant,Out-of-pocket,Never,Occasional,21.6,Yes,Yes,Complete,2023-10-31
+1388,Female,83,Ogun,Peri-urban,Driver,Out-of-pocket,Never,None,,No,Yes,Complete,2022-04-18
+1389,Male,0,Other,Rural,Infant/Toddler,Out-of-pocket,Never,None,14.5,No,Yes,None,2024-11-10
+1390,Male,47,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,23.6,Yes,No,Partial,2022-04-01
+1391,Male,58,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,Occasional,,No,Yes,Complete,2022-10-18
+1392,Female,2,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,20.7,Yes,Yes,None,2023-02-01
+1393,Female,18,Ogun,Urban,Student,NHIA,,Occasional,25.0,Yes,No,Complete,2022-11-01
+1394,Female,42,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,None,26.8,No,No,Complete,2024-11-02
+1395,Female,1,Ogun,Rural,Infant/Toddler,Out-of-pocket,Never,None,13.0,No,Yes,None,2022-12-30
+1396,Female,23,Lagos,Rural,Civil servant,Out-of-pocket,Never,Occasional,33.9,Yes,No,Complete,2023-01-22
+1397,Female,63,Lagos,Urban,Unemployed,Out-of-pocket,Never,None,36.3,Yes,Yes,None,2022-04-03
+1398,Female,36,Ogun,Urban,Housewife,NHIA,Never,None,26.4,Yes,No,Complete,2022-02-28
+1399,Female,33,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,None,39.0,No,Yes,Partial,2022-09-21
+1400,Female,28,Lagos,Peri-urban,Driver,NHIA,Never,None,22.0,No,No,Complete,2022-09-06
+1401,Male,22,Ogun,Urban,Housewife,NHIA,Former,Occasional,19.0,Yes,No,Complete,2025-05-28
+1402,Female,85,Ogun,Urban,Student,Out-of-pocket,Never,None,21.8,No,No,Complete,2024-09-05
+1403,Male,60,Ogun,Urban,Farmer,Private HMO,Current,Occasional,24.4,No,No,Partial,2024-03-11
+1404,Female,0,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,24.8,No,,Complete,2022-11-14
+1405,Female,86,Ogun,Urban,Artisan,Out-of-pocket,,Occasional,24.0,Yes,Yes,Complete,2022-09-16
+1406,Female,51,Lagos,Urban,Civil servant,Out-of-pocket,Never,Occasional,21.0,Yes,Yes,Complete,2023-02-06
+1407,Female,21,Other,Urban,Driver,Out-of-pocket,Never,Occasional,20.8,No,Yes,Complete,2023-04-12
+1408,Female,58,Ogun,Rural,Student,Out-of-pocket,Never,None,31.4,Yes,No,Partial,2023-01-20
+1409,Female,11,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,19.4,Yes,Yes,Partial,2022-11-14
+1410,Male,90,Ogun,Urban,Student,Out-of-pocket,Former,Occasional,23.0,Yes,Yes,Partial,2022-08-15
+1411,Female,42,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,Regular,15.7,No,Yes,Complete,2024-03-23
+1412,Female,43,Lagos,Urban,Trader,Out-of-pocket,Never,None,19.6,No,Yes,Complete,2022-06-16
+1413,Male,2,Ogun,Rural,Infant/Toddler,Out-of-pocket,Never,None,18.1,Yes,Yes,Complete,2023-04-30
+1414,Female,65,Osun,Rural,Housewife,Out-of-pocket,Former,Regular,29.1,No,No,Complete,2023-02-11
+1415,Male,2,Ogun,Urban,Infant/Toddler,Private HMO,Never,None,16.8,No,Yes,None,2022-04-12
+1416,Male,1,Ogun,Urban,Infant/Toddler,NHIA,Never,None,18.5,Yes,Yes,Complete,2022-06-21
+1417,Female,10,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,17.9,,Yes,None,2023-10-16
+1418,Female,56,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,25.3,Yes,Yes,Complete,2022-03-16
+1419,F,1,Oyo,Urban,Infant/Toddler,Out-of-pocket,Never,None,16.6,No,Yes,Partial,2022-05-28
+1420,Male,67,Ogun,Urban,Artisan,Out-of-pocket,Former,None,22.5,No,No,Partial,2024-08-14
+1421,Female,47,Ogun,Urban,Teacher,Out-of-pocket,Never,Occasional,24.0,Yes,Yes,Partial,2023-04-27
+1422,Female,12,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,19.3,No,Yes,Partial,2022-09-03
+1423,Female,1,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,20.0,Yes,Yes,Complete,2024-12-29
+1424,Male,14,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,19.0,Yes,Yes,Partial,2023-12-13
+1425,Male,53,Ogun,Peri-urban,Driver,Private HMO,Never,Occasional,31.1,Yes,Yes,Complete,2022-03-08
+1426,Male,52,Ogun,Urban,Trader,NHIA,Never,None,17.4,,Yes,Complete,2023-01-21
+1427,Male,5,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,19.7,Yes,Yes,Complete,2022-06-20
+1428,Male,59,Ogun,Urban,Unemployed,NHIA,Never,None,21.7,Yes,Yes,Complete,2023-06-24
+1429,Female,9,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,21.4,,Yes,None,2022-07-22
+1430,Male,,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,23.6,No,Yes,Complete,2022-10-04
+1431,Female,88,Ogun,Rural,Farmer,Private HMO,Never,None,17.4,No,No,Complete,2022-08-14
+1432,Female,52,Ogun,Rural,Teacher,NHIA,Never,None,32.2,No,No,Complete,2022-08-08
+1433,Male,47,Ogun,Urban,Student,Out-of-pocket,Current,Occasional,32.8,No,Yes,Partial,2023-05-05
+1434,Male,44,Ondo,Urban,Artisan,Out-of-pocket,Never,None,20.8,Yes,Yes,Partial,2023-01-21
+1435,Female,5,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,13.1,Yes,Yes,None,2022-09-04
+1436,Female,8,Ogun,Peri-urban,Student/Child,NHIA,Never,None,16.7,Yes,Yes,Partial,2022-04-27
+1437,Female,14,Ogun,Urban,Student/Child,Out-of-pocket,,None,16.0,No,Yes,Complete,2023-12-13
+1438,Male,,Ogun,Urban,Student,Out-of-pocket,Current,Regular,26.1,Yes,No,Complete,2022-10-19
+1439,FEMALE,,Oyo,Urban,Artisan,Out-of-pocket,Never,Occasional,23.7,Yes,Yes,Complete,2023-05-06
+1440,Male,62,Ogun,Peri-urban,Trader,Out-of-pocket,Never,None,16.0,Yes,Yes,Partial,2022-07-10
+1441,Female,48,Ogun,Urban,Artisan,NHIA,Never,Regular,22.5,No,Yes,None,2022-08-28
+1442,Male,199,Ondo,Urban,Student/Child,Out-of-pocket,Never,None,23.0,No,Yes,Complete,2024-11-20
+1443,Female,62,Oyo,Urban,Student,Out-of-pocket,Never,Occasional,,Yes,Yes,Complete,2022-02-17
+1444,Male,7,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,14.9,Yes,Yes,Partial,2021-12-20
+1445,female,25,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,None,20.7,Yes,Yes,Partial,2022-11-10
+1446,Female,45,Ogun,Peri-urban,Civil servant,NHIA,Never,None,22.3,No,No,Partial,2023-03-07
+1447,Female,72,Ogun,Peri-urban,Driver,NHIA,Never,Occasional,32.8,Yes,Yes,Complete,2022-11-18
+1448,Female,63,Ogun,Urban,Student,NHIA,Never,None,19.6,Yes,Yes,Complete,2023-12-16
+1449,Female,4,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,15.6,No,Yes,Complete,2023-02-26
+1450,Male,54,Lagos,Rural,Driver,NHIA,Never,None,25.7,Yes,No,Complete,2022-12-31
+1451,Male,2,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,19.4,No,No,Partial,2022-08-30
+1452,Male,86,Ogun,Urban,Artisan,NHIA,Never,None,21.7,Yes,No,Complete,2024-11-27
+1453,Male,57,Ogun,Urban,Driver,Out-of-pocket,Current,None,,Yes,Yes,Complete,2022-09-25
+1454,Female,1,Ogun,Rural,Infant/Toddler,Out-of-pocket,Never,None,19.0,No,No,None,2023-03-22
+1455,Male,10,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,18.3,Yes,No,Complete,2023-05-07
+1456,Male,1,Lagos,Rural,Infant/Toddler,NHIA,Never,None,16.1,No,No,Complete,2023-01-26
+1457,Female,72,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,None,27.9,Yes,No,None,2022-05-23
+1458,Male,28,Lagos,Urban,Unemployed,Private HMO,Former,None,36.8,Yes,Yes,Complete,2023-10-06
+1459,Female,56,Ogun,Urban,Housewife,Out-of-pocket,Never,Occasional,26.9,Yes,Yes,Partial,2022-07-06
+1460,Male,46,Lagos,Urban,Housewife,Out-of-pocket,Never,None,15.6,No,Yes,Complete,2022-05-23
+1461,Male,18,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,Regular,31.5,No,Yes,None,2022-04-12
+1462,Male,13,Lagos,Peri-urban,Student/Child,NHIA,Never,None,21.8,No,Yes,Complete,2023-03-03
+1463,Female,71,Lagos,Urban,Unemployed,Out-of-pocket,Never,Occasional,36.0,No,Yes,Complete,2023-06-06
+1464,Male,27,Ogun,Rural,Unemployed,Out-of-pocket,Former,Occasional,33.1,Yes,No,None,2022-10-20
+1465,Female,33,Ogun,Urban,Driver,Out-of-pocket,Former,None,22.9,,Yes,Partial,2024-09-02
+1466,Male,62,Oyo,Urban,Driver,Out-of-pocket,Never,Occasional,29.3,Yes,No,Complete,2022-08-23
+1467,Female,53,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,22.4,Yes,,Complete,2022-08-20
+1468,Male,67,Lagos,Rural,Artisan,NHIA,Never,Occasional,25.5,No,Yes,Complete,2025-01-01
+1469,Male,12,Other,Rural,Student/Child,Out-of-pocket,Never,None,16.6,No,Yes,Complete,2023-01-10
+1470,Female,17,Oyo,Peri-urban,Student/Child,Out-of-pocket,Never,None,11.7,No,Yes,Complete,2024-06-09
+1471,Female,17,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,15.8,Yes,Yes,Complete,2022-12-10
+1472,Male,34,Ogun,Rural,Farmer,NHIA,Former,Occasional,25.9,Yes,Yes,None,2022-06-25
+1473,Female,12,Other,Rural,Student/Child,Out-of-pocket,Never,None,17.8,,Yes,Partial,2023-03-14
+1474,Female,3,Ogun,Rural,Infant/Toddler,Out-of-pocket,Never,None,12.7,No,Yes,None,2024-09-25
+1475,Female,23,Ogun,Urban,Student,Private HMO,Never,None,17.1,Yes,No,Complete,2023-04-10
+1476,Female,15,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,13.2,Yes,No,Complete,2023-08-23
+1477,Male,39,Lagos,Peri-urban,Trader,Out-of-pocket,Never,Occasional,33.2,No,No,Partial,2022-11-21
+1478,Male,60,Ogun,Peri-urban,Civil servant,Out-of-pocket,Former,None,25.1,No,Yes,Complete,2023-02-19
+1479,Female,49,Ogun,Urban,Farmer,Out-of-pocket,Never,None,26.3,No,Yes,Complete,2021-12-10
+1480,Female,34,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,Occasional,22.7,Yes,No,None,2023-01-19
+1481,Female,37,Lagos,Rural,Farmer,Out-of-pocket,Former,Occasional,23.1,No,No,Partial,2021-12-17
+1482,Female,3,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,20.9,No,Yes,Complete,2022-06-12
+1483,Male,34,Oyo,Rural,Driver,Out-of-pocket,Current,Occasional,27.9,No,Yes,Complete,2023-01-07
+1484,Female,34,Lagos,Urban,Teacher,Out-of-pocket,Never,Regular,,No,No,Complete,2025-04-25
+1485,Male,5,Other,Urban,Student/Child,NHIA,Never,None,18.4,No,No,Partial,2022-03-20
+1486,Male,30,Ondo,Urban,Driver,NHIA,Never,None,27.3,No,Yes,Complete,2024-03-17
+1487,Female,21,Ogun,Peri-urban,Driver,Out-of-pocket,Never,Regular,23.3,No,No,None,2022-05-02
+1488,Male,0,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,17.8,No,Yes,Complete,2023-03-30
+1489,Female,39,Ogun,Urban,Driver,Out-of-pocket,Former,Occasional,17.5,No,Yes,Complete,2022-10-31
+1490,Female,39,Other,Peri-urban,Trader,Private HMO,,None,41.2,No,Yes,Partial,2024-10-14
+1491,Female,60,Ogun,Urban,Driver,Out-of-pocket,Never,None,33.2,No,Yes,None,2023-09-22
+1492,Male,62,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,32.5,No,Yes,None,2022-09-09
+1493,Male,48,Oyo,Rural,Driver,Out-of-pocket,Never,Occasional,22.0,No,Yes,Complete,2023-05-21
+1494,Female,26,Ogun,Peri-urban,Unemployed,NHIA,Never,Occasional,25.5,No,Yes,Complete,2023-05-03
+1495,Female,63,Oyo,Peri-urban,Farmer,Out-of-pocket,Never,None,21.3,No,No,Partial,2022-03-23
+1496,Female,28,Ogun,Peri-urban,Farmer,Out-of-pocket,,None,18.7,Yes,Yes,None,2022-12-12
+1497,Male,28,Ogun,Rural,Unemployed,Out-of-pocket,Never,None,22.4,No,No,None,2025-04-03
+1498,Male,56,Ogun,Urban,Student,Private HMO,Never,None,32.4,Yes,No,Complete,2023-07-28
+1499,Male,34,Ogun,Urban,Farmer,NHIA,Current,None,29.9,Yes,Yes,Partial,2022-03-23
+1500,Male,23,Ogun,Urban,Student,Out-of-pocket,Current,Regular,20.5,Yes,Yes,Complete,2023-03-12
+1501,Female,41,Ondo,Peri-urban,Student,Out-of-pocket,Never,None,23.9,No,Yes,Complete,2023-04-02
+1502,Male,91,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,None,29.4,No,Yes,Complete,2022-10-16
+1503,Male,78,Ogun,Peri-urban,Unemployed,NHIA,Never,None,22.5,Yes,Yes,Complete,2024-02-19
+1504,Female,15,Oyo,Urban,Student/Child,Out-of-pocket,Never,None,18.1,Yes,No,Complete,2025-01-05
+1505,Male,16,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,17.7,Yes,Yes,Complete,2024-01-21
+1506,Female,60,Ogun,Peri-urban,Farmer,NHIA,Never,Occasional,27.5,No,No,Partial,2023-02-18
+1507,Male,17,Osun,Rural,Student/Child,Out-of-pocket,Never,None,19.5,No,No,Partial,2023-01-17
+1508,Male,58,Ogun,Urban,Unemployed,Out-of-pocket,Never,Occasional,22.1,No,Yes,Complete,2023-02-07
+1509,Male,27,Ogun,Urban,Driver,Out-of-pocket,Never,None,22.6,Yes,Yes,Partial,2022-09-03
+1510,Female,5,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,17.0,Yes,Yes,Complete,2023-09-03
+1511,Female,1,Lagos,Urban,Infant/Toddler,Out-of-pocket,Never,None,18.1,Yes,Yes,Complete,2024-02-20
+1512,MALE,63,Ogun,Urban,Student,Out-of-pocket,Never,Occasional,24.9,No,Yes,None,2023-07-10
+1513,Male,7,Ogun,Urban,Student/Child,NHIA,Never,None,17.9,Yes,Yes,Complete,2023-10-31
+1514,Female,39,Lagos,Peri-urban,Driver,Out-of-pocket,Never,None,18.3,No,Yes,Complete,2024-01-07
+1515,Male,22,Ogun,Urban,Unemployed,NHIA,Never,Regular,26.9,No,Yes,Partial,2022-09-10
+1516,Female,6,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,15.0,Yes,No,Complete,2024-01-16
+1517,Male,15,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,,Yes,Yes,Complete,2023-08-31
+1518,Male,42,Ogun,Rural,Artisan,Out-of-pocket,Former,Occasional,24.1,No,No,Partial,2024-03-24
+1519,Female,12,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,13.6,No,Yes,Partial,2022-12-21
+1520,Female,45,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,28.4,Yes,No,Complete,2022-10-09
+1521,Male,47,Other,Urban,Student,NHIA,Never,Occasional,15.8,Yes,Yes,None,2023-12-06
+1522,Male,38,Ogun,Peri-urban,Student,Out-of-pocket,Never,Occasional,28.9,Yes,Yes,Complete,2022-04-22
+1523,Male,1,Ogun,Rural,Infant/Toddler,NHIA,Never,None,12.5,Yes,No,Complete,2022-08-14
+1524,Female,49,Ogun,Urban,Unemployed,Out-of-pocket,Never,Occasional,29.1,No,No,Complete,2022-06-17
+1525,Male,6,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,,Yes,Yes,Complete,2023-05-20
+1526,Female,27,Other,Urban,Trader,NHIA,Never,None,25.2,Yes,Yes,None,2024-09-05
+1527,Female,65,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,None,22.7,Yes,,Partial,2023-05-21
+1528,Female,77,Ogun,Rural,Housewife,Out-of-pocket,Never,Occasional,25.5,No,No,Complete,2023-07-12
+1529,Male,44,Ogun,Urban,Unemployed,Out-of-pocket,Former,Occasional,22.6,No,Yes,Complete,2022-12-28
+1530,Male,25,Ogun,Urban,Housewife,Out-of-pocket,,Occasional,,Yes,Yes,Complete,2023-03-19
+1531,Male,54,Ogun,Peri-urban,Farmer,NHIA,Never,Occasional,19.4,Yes,No,Partial,2023-07-15
+1532,MALE,60,Other,Peri-urban,Trader,Out-of-pocket,Never,Occasional,28.1,Yes,Yes,Complete,2024-11-08
+1533,Female,33,Lagos,Urban,Driver,NHIA,Former,None,26.4,Yes,Yes,None,2023-07-02
+1534,Female,62,Ogun,Urban,Artisan,Out-of-pocket,Never,Occasional,17.1,No,Yes,Complete,2023-02-12
+1535,Female,12,Ogun,Urban,Student/Child,NHIA,Never,None,15.4,Yes,Yes,Complete,2022-03-27
+1536,Female,3,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,18.0,No,Yes,None,2023-02-26
+1537,Female,39,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,Regular,26.3,Yes,No,None,2023-02-23
+1538,Male,10,Ogun,Peri-urban,Student/Child,NHIA,Never,None,14.9,No,No,Complete,2022-04-28
+1539,Male,13,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,11.0,Yes,No,Complete,2023-01-21
+1540,Male,51,Lagos,Urban,Unemployed,Out-of-pocket,Never,Occasional,31.6,Yes,Yes,None,2022-07-20
+1541,Female,90,Ondo,Urban,Farmer,NHIA,Current,None,24.0,Yes,,Partial,2023-01-03
+1542,Female,36,Ogun,Urban,Artisan,Out-of-pocket,Former,None,30.9,Yes,No,Partial,2022-09-18
+1543,Female,54,Osun,Rural,Housewife,Out-of-pocket,,None,26.1,Yes,Yes,Partial,2023-04-19
+1544,Female,81,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,28.1,No,Yes,None,2023-12-24
+1545,Female,12,Ogun,Urban,Student/Child,Out-of-pocket,,None,18.4,No,No,Complete,2022-08-01
+1546,Female,21,Oyo,Urban,Farmer,Out-of-pocket,Never,Occasional,32.0,No,No,Complete,2021-12-19
+1547,Female,25,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,29.3,Yes,No,Complete,2023-03-02
+1548,Male,7,Ogun,Peri-urban,Student/Child,NHIA,Never,None,19.1,No,Yes,Partial,2022-07-08
+1549,Female,47,Lagos,Peri-urban,Farmer,NHIA,Never,None,22.2,No,No,Complete,2024-06-07
+1550,Female,24,Ogun,Urban,Farmer,NHIA,Never,None,25.2,No,Yes,Complete,2024-05-14
+1551,Female,23,Oyo,Rural,Student,Out-of-pocket,Never,Occasional,62.0,No,Yes,Partial,2023-02-15
+1552,Female,7,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,17.1,No,No,Complete,2023-05-07
+1553,Female,14,Oyo,Peri-urban,Student/Child,Out-of-pocket,Never,None,20.9,No,Yes,None,2023-03-18
+1554,Female,78,Ogun,Peri-urban,Student,NHIA,Never,Regular,17.4,Yes,No,Complete,2022-06-07
+1555,Male,4,Ogun,Rural,Infant/Toddler,Out-of-pocket,Never,None,,No,No,Partial,2023-10-05
+1556,Female,14,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,20.6,No,No,Partial,2023-04-28
+1557,Male,32,Oyo,Peri-urban,Farmer,Out-of-pocket,Current,Occasional,35.4,Yes,No,Complete,2023-06-22
+1558,Female,22,Ogun,Urban,Farmer,NHIA,Never,None,27.6,No,Yes,Complete,2024-08-19
+1559,Female,19,Oyo,Urban,Farmer,Out-of-pocket,Never,Occasional,25.2,Yes,Yes,Complete,2022-11-19
+1560,Female,15,Ogun,Rural,Student/Child,NHIA,Never,None,11.0,Yes,Yes,Partial,2022-07-09
+1561,Female,13,Ogun,Peri-urban,Student/Child,NHIA,Never,None,23.2,No,No,Partial,2024-04-28
+1562,Female,6,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,17.9,Yes,Yes,Complete,2022-09-24
+1563,Male,54,Ogun,Urban,Civil servant,Out-of-pocket,Never,Occasional,33.6,No,No,Complete,2023-03-31
+1564,Female,61,Osun,Rural,Housewife,Out-of-pocket,Never,None,26.9,No,Yes,None,2023-01-29
+1565,Male,46,Ogun,Rural,Trader,Out-of-pocket,Never,None,19.5,Yes,Yes,Complete,2023-09-24
+1566,Female,43,Ogun,Rural,Student,Out-of-pocket,Never,None,20.5,No,,None,2024-03-03
+1567,Female,42,Ogun,Urban,Artisan,NHIA,Never,Occasional,21.1,Yes,Yes,Complete,2023-07-21
+1568,Female,3,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,12.8,Yes,Yes,Complete,2023-04-21
+1569,Female,27,Ogun,Rural,Farmer,Out-of-pocket,Never,None,34.0,No,No,Complete,2023-05-21
+1570,Female,31,Ondo,Urban,Civil servant,NHIA,Never,None,26.5,Yes,Yes,Complete,2024-04-18
+1571,Male,24,Ogun,Urban,Trader,Out-of-pocket,Never,Occasional,23.9,Yes,No,None,2024-12-01
+1572,Male,58,Ogun,Rural,Teacher,Out-of-pocket,Never,None,33.6,No,No,Partial,2023-11-13
+1573,Male,27,Ogun,Urban,Farmer,NHIA,Never,Regular,20.4,Yes,Yes,Partial,2023-02-05
+1574,Female,45,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,None,25.8,No,Yes,Partial,2023-10-07
+1575,Male,58,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,27.9,Yes,Yes,Partial,2024-06-11
+1576,Male,23,Ogun,Peri-urban,Trader,Out-of-pocket,Never,None,21.0,,Yes,Partial,2024-10-04
+1577,Male,66,Ogun,Urban,Student,Out-of-pocket,,None,22.2,No,,Partial,2025-07-20
+1578,Male,32,Lagos,Peri-urban,Artisan,Out-of-pocket,Never,None,21.8,Yes,No,None,2022-05-27
+1579,Male,52,Other,Urban,Artisan,Out-of-pocket,Former,None,32.9,Yes,Yes,Partial,2024-01-09
+1580,Male,26,Other,Rural,Trader,Out-of-pocket,Never,Regular,35.5,No,,Complete,2023-08-22
+1581,Male,31,Oyo,Urban,Artisan,Out-of-pocket,Never,None,26.1,No,Yes,Complete,2022-12-27
+1582,Female,24,Ogun,Peri-urban,Housewife,Out-of-pocket,,None,24.1,Yes,Yes,Complete,2022-12-12
+1583,Male,12,Lagos,Peri-urban,Student/Child,NHIA,Never,None,15.7,No,Yes,Complete,2022-07-22
+1584,F,36,Ogun,Urban,Housewife,Out-of-pocket,Never,None,25.5,Yes,Yes,Complete,2022-05-26
+1585,Male,84,Ogun,Urban,Civil servant,NHIA,Current,None,22.6,No,Yes,Complete,2022-11-04
+1586,Male,61,Ogun,Peri-urban,Driver,Out-of-pocket,Current,None,,Yes,No,Complete,2024-09-19
+1587,Female,11,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,11.8,No,Yes,None,2022-06-06
+1588,Female,20,OTHER,Urban,Trader,Out-of-pocket,Never,None,23.4,No,No,Partial,2023-06-08
+1589,Female,13,Oyo,Peri-urban,Student/Child,Out-of-pocket,Never,None,15.3,No,No,Complete,2022-06-02
+1590,Female,6,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,12.5,,No,None,2023-05-07
+1591,Female,65,Ogun,Peri-urban,Driver,Out-of-pocket,Never,Regular,23.8,No,Yes,None,2022-11-02
+1592,Male,23,Ogun,Urban,Driver,Out-of-pocket,Current,None,23.2,No,Yes,None,2023-02-18
+1593,Male,33,Ogun,Rural,Housewife,Out-of-pocket,Never,Occasional,29.5,No,No,Complete,2022-09-29
+1594,Male,15,Lagos,Peri-urban,Student/Child,Out-of-pocket,Never,None,17.7,No,Yes,Complete,2022-11-28
+1595,F,11,Other,Urban,Student/Child,NHIA,Never,None,14.1,No,No,Complete,2023-12-10
+1596,Female,27,Ogun,Urban,Student,Out-of-pocket,Never,Occasional,26.2,No,No,Partial,2025-01-23
+1597,Female,63,Ogun,Urban,Student,Out-of-pocket,Never,None,28.7,No,Yes,Partial,2025-04-03
+1598,Male,49,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,29.3,Yes,Yes,Partial,2023-10-24
+1599,Female,68,Ogun,Peri-urban,Student,Out-of-pocket,Never,Occasional,21.8,No,Yes,Partial,2023-09-06
+1600,Female,61,Ogun,Urban,Trader,Out-of-pocket,Never,Occasional,,No,Yes,None,2023-06-22
+1601,Female,31,Ogun,Peri-urban,Trader,Out-of-pocket,Never,None,,No,No,Partial,2024-11-03
+1602,Male,57,Ogun,Urban,Student,NHIA,Never,None,24.2,No,Yes,None,2022-08-19
+1603,Female,77,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,29.1,Yes,Yes,None,2024-01-19
+1604,Male,53,Ogun,Urban,Driver,Out-of-pocket,Never,Regular,22.5,Yes,Yes,Complete,2022-10-05
+1605,Male,77,Lagos,Peri-urban,Unemployed,Out-of-pocket,Never,None,28.7,Yes,No,None,2024-03-31
+1606,Male,49,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,None,13.2,No,No,Complete,2022-12-25
+1607,Female,58,Oyo,Urban,Farmer,NHIA,Never,None,23.5,Yes,Yes,Complete,2024-11-29
+1608,Female,6,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,16.7,No,Yes,None,2023-04-23
+1609,Female,53,Ogun,Urban,Housewife,Out-of-pocket,Current,Occasional,24.6,No,Yes,Complete,2022-06-28
+1610,Female,30,Ogun,Rural,Student,Out-of-pocket,,None,21.2,No,Yes,Complete,2023-11-05
+1611,Male,18,Lagos,Urban,Unemployed,Out-of-pocket,Never,Regular,22.1,Yes,Yes,None,2022-10-06
+1612,FEMALE,51,Ogun,Peri-urban,Driver,Out-of-pocket,Never,None,11.0,No,Yes,Complete,2025-04-28
+1613,Female,89,Ogun,Urban,Farmer,Out-of-pocket,Never,Regular,20.2,,Yes,Complete,2023-05-13
+1614,Female,66,Ogun,Urban,Housewife,Private HMO,Never,None,31.0,Yes,Yes,Complete,2022-08-08
+1615,Male,32,Other,Peri-urban,Driver,NHIA,Never,None,22.5,Yes,No,Complete,2023-03-05
+1616,Female,45,Ogun,Peri-urban,Teacher,Out-of-pocket,,None,23.1,No,No,Complete,2022-04-24
+1617,Male,48,Ogun,Urban,Driver,Out-of-pocket,Former,Regular,13.4,Yes,Yes,Complete,2023-12-24
+1618,FEMALE,23,Oyo,Rural,Unemployed,Out-of-pocket,Never,Regular,17.0,No,No,None,2023-04-30
+1619,Male,8,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,18.8,No,Yes,Complete,2022-11-21
+1620,Male,11,Ogun,Urban,Student/Child,NHIA,Never,None,15.5,Yes,Yes,Partial,2025-03-21
+1621,Female,60,Lagos,Urban,Artisan,Private HMO,Never,None,18.8,Yes,No,Complete,2023-07-14
+1622,Female,27,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,None,22.2,Yes,Yes,Complete,2022-11-18
+1623,Female,86,Ogun,Peri-urban,Driver,Out-of-pocket,Former,None,25.3,Yes,No,Partial,2022-08-08
+1624,Female,28,Ogun,Urban,Student,Out-of-pocket,Never,None,,No,,Complete,2022-10-09
+1625,Female,79,Ogun,Rural,Civil servant,Out-of-pocket,Never,Occasional,15.1,,No,Complete,2022-03-30
+1626,Male,19,Ondo,Peri-urban,Trader,Out-of-pocket,Never,Occasional,24.7,No,No,Complete,2022-08-31
+1627,Male,60,Ogun,Rural,Driver,Out-of-pocket,Never,Regular,28.5,No,Yes,Complete,2022-08-09
+1628,Female,11,Ogun,Rural,Student/Child,Private HMO,Never,None,19.2,No,No,Complete,2022-06-28
+1629,Male,23,Ogun,Rural,Student,Out-of-pocket,Never,None,30.1,No,No,Complete,2024-01-14
+1630,Female,61,Ogun,Peri-urban,Driver,Out-of-pocket,Never,None,17.4,Yes,No,Complete,2022-09-17
+1631,Male,78,Ogun,Urban,Teacher,NHIA,Former,None,25.8,No,No,Complete,2022-08-22
+1632,Female,45,Ogun,Urban,Student,NHIA,Former,Occasional,24.1,Yes,No,Complete,2023-05-29
+1633,Male,8,Ondo,Peri-urban,Student/Child,Out-of-pocket,Never,None,11.0,No,No,None,2023-02-06
+1634,Male,21,Ogun,Urban,Teacher,Out-of-pocket,Never,None,24.4,No,No,Complete,2022-12-15
+1635,Female,1,Lagos,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,17.4,Yes,No,Partial,2023-12-29
+1636,Female,14,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,16.0,No,Yes,Partial,2022-07-22
+1637,Female,50,Ogun,Rural,Housewife,Out-of-pocket,Never,None,31.5,No,No,Complete,2021-12-17
+1638,Male,40,Lagos,Urban,Farmer,Out-of-pocket,Never,None,27.2,Yes,Yes,Complete,2023-11-08
+1639,Female,50,Lagos,Rural,Unemployed,Out-of-pocket,Never,Occasional,17.8,No,,Complete,2024-07-24
+1640,Male,53,Ogun,Urban,Trader,NHIA,Former,Occasional,28.0,No,Yes,Complete,2024-11-09
+1641,Male,52,Ogun,Urban,Teacher,Out-of-pocket,Former,None,23.2,Yes,No,Complete,2022-07-26
+1642,Male,52,Lagos,Rural,Trader,Out-of-pocket,Never,Occasional,,No,No,Complete,2023-05-16
+1643,Female,4,Ogun,Rural,Infant/Toddler,Out-of-pocket,Never,None,14.5,No,No,None,2023-05-23
+1644,Female,7,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,11.2,No,No,Partial,2023-01-31
+1645,Male,46,Ogun,Rural,Trader,Out-of-pocket,Never,None,21.3,Yes,No,Complete,2023-09-08
+1646,Female,48,Ogun,Urban,Student,NHIA,Never,Occasional,19.8,Yes,Yes,None,2024-06-11
+1647,Male,10,Ogun,Rural,Student/Child,Out-of-pocket,,None,16.3,Yes,No,Complete,2024-04-01
+1648,Female,19,Ogun,Urban,Artisan,Out-of-pocket,Never,None,24.6,Yes,Yes,Complete,2023-08-12
+1649,Female,50,Ondo,Peri-urban,Civil servant,NHIA,Never,None,24.7,Yes,,Complete,2024-01-22
+1650,Male,10,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,17.1,No,Yes,None,2023-07-30
+1651,Female,25,Ogun,Urban,Artisan,Out-of-pocket,Never,None,22.0,Yes,Yes,Complete,2022-01-08
+1652,Female,87,Other,Peri-urban,Civil servant,NHIA,Never,None,23.1,No,Yes,Partial,2024-02-06
+1653,Female,61,Ogun,Peri-urban,Unemployed,NHIA,Never,None,27.1,No,Yes,Partial,2024-06-02
+1654,Female,5,Ogun,Urban,Student/Child,Out-of-pocket,,None,17.9,No,No,Complete,2023-11-14
+1655,Male,47,Ogun,Rural,Driver,NHIA,Current,Regular,26.6,No,Yes,Complete,2024-03-19
+1656,Female,23,Ogun,Peri-urban,Driver,NHIA,Never,Occasional,21.6,No,No,Complete,2025-04-22
+1657,Female,43,Ogun,Urban,Driver,Out-of-pocket,Never,None,29.9,No,Yes,Partial,2022-11-12
+1658,Female,17,Other,Peri-urban,Student/Child,Out-of-pocket,Never,None,16.0,Yes,Yes,Complete,2022-10-19
+1659,Male,30,Lagos,Urban,Housewife,Out-of-pocket,Never,None,,No,No,Complete,2022-11-12
+1660,Female,15,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,13.9,Yes,Yes,Complete,2023-10-04
+1661,Male,20,Ogun,Peri-urban,Driver,Out-of-pocket,Never,None,25.0,,Yes,Partial,2023-07-16
+1662,Male,90,Ondo,Urban,Trader,Out-of-pocket,Former,Occasional,19.4,Yes,Yes,Partial,2023-07-01
+1663,Female,5,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,14.1,No,Yes,Complete,2022-09-16
+1664,Male,1,Oyo,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,18.5,No,Yes,Complete,2022-12-04
+1665,Male,29,Ogun,Urban,Artisan,Out-of-pocket,Never,None,17.5,No,Yes,Complete,2022-11-04
+1666,Female,53,Lagos,Rural,Farmer,Out-of-pocket,Never,None,31.7,No,Yes,Complete,2023-01-17
+1667,Female,40,Lagos,Peri-urban,Driver,Out-of-pocket,Former,None,27.4,No,Yes,Complete,2023-01-27
+1668,Male,71,Ogun,Urban,Trader,Out-of-pocket,Never,Regular,23.7,Yes,No,Partial,2023-07-06
+1669,Male,16,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,19.8,Yes,Yes,Complete,2023-08-16
+1670,Male,27,Oyo,Urban,Farmer,Out-of-pocket,Current,Occasional,,No,Yes,Complete,2023-05-16
+1671,Male,6,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,13.6,No,Yes,Complete,2023-05-17
+1672,Female,28,Ogun,Urban,Housewife,Out-of-pocket,Former,None,23.7,No,Yes,Complete,2023-09-12
+1673,Male,74,Ogun,Rural,Unemployed,Out-of-pocket,,None,,Yes,No,Partial,2022-10-24
+1674,Male,44,Ogun,Urban,Student,NHIA,Never,None,24.5,Yes,Yes,Partial,2023-07-21
+1675,Female,15,Ogun,Peri-urban,Student/Child,Private HMO,Never,None,15.0,No,Yes,Complete,2025-05-27
+1676,Female,34,Ogun,Urban,Teacher,Private HMO,Never,Regular,18.3,Yes,Yes,Complete,2022-04-25
+1677,Female,86,Ogun,Urban,Trader,Out-of-pocket,Never,None,23.6,No,Yes,Partial,2023-03-16
+1678,Male,34,Ondo,Peri-urban,Artisan,Out-of-pocket,Never,Regular,26.4,Yes,No,Partial,2023-01-29
+1679,Female,3,Ogun,Peri-urban,Infant/Toddler,Private HMO,Never,None,14.8,Yes,No,None,2023-07-24
+1680,Male,36,Ogun,Rural,Civil servant,Out-of-pocket,Former,None,23.0,No,No,None,2022-07-16
+1681,Female,6,Ogun,Urban,Student/Child,NHIA,Never,None,16.0,No,Yes,None,2022-02-15
+1682,Female,12,Ondo,Urban,Student/Child,NHIA,Never,None,20.8,Yes,Yes,None,2022-05-28
+1683,Male,4,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,20.0,Yes,Yes,None,2024-05-19
+1684,Female,25,Oyo,Urban,Farmer,Out-of-pocket,Never,Occasional,31.4,Yes,No,Partial,2022-12-07
+1685,Male,53,Ogun,Rural,Artisan,Out-of-pocket,,Regular,,No,,Partial,2023-02-07
+1686,Female,34,Ogun,Rural,Unemployed,Out-of-pocket,Never,Occasional,31.1,No,No,Partial,2025-03-25
+1687,Male,32,Osun,Rural,Civil servant,Out-of-pocket,Never,Occasional,22.3,No,No,Complete,2025-04-19
+1688,Female,67,Ondo,Urban,Housewife,NHIA,Never,None,24.4,No,Yes,Complete,2023-02-17
+1689,Male,61,Ogun,Urban,Student,Out-of-pocket,Never,None,24.4,Yes,Yes,None,2023-02-11
+1690,Male,22,Ogun,Peri-urban,Student,Out-of-pocket,Never,Occasional,28.3,,No,Complete,2023-01-21
+1691,Female,16,Ogun,Urban,Student/Child,NHIA,Never,None,14.7,No,No,Complete,2024-05-12
+1692,Female,83,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,None,26.2,Yes,Yes,Complete,2024-03-02
+1693,Female,10,Ondo,Urban,Student/Child,Out-of-pocket,Never,None,16.1,Yes,Yes,Complete,2023-01-31
+1694,M,17,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,14.9,Yes,Yes,Complete,2022-09-25
+1695,Male,68,Ogun,Rural,Civil servant,Out-of-pocket,Never,None,30.1,Yes,No,Complete,2023-06-10
+1696,Female,39,Ogun,Urban,Trader,Out-of-pocket,Never,None,30.8,Yes,Yes,Complete,2024-04-10
+1697,Female,59,Ogun,Rural,Civil servant,NHIA,Never,None,29.0,No,Yes,Complete,2024-07-23
+1698,Male,34,Ogun,Urban,Artisan,Out-of-pocket,Former,None,26.2,Yes,No,Complete,2023-03-06
+1699,Female,64,Lagos,Urban,Driver,Out-of-pocket,Never,Occasional,29.2,No,Yes,Complete,2023-02-28
+1700,Male,17,Ogun,Urban,Student/Child,NHIA,Never,None,16.4,No,Yes,Complete,2023-03-17
+1701,Female,5,Ogun,Urban,Student/Child,NHIA,Never,None,17.5,Yes,No,Complete,2022-08-23
+1702,Male,,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,27.1,No,Yes,Partial,2023-03-17
+1703,Male,0,Other,Urban,Infant/Toddler,NHIA,Never,None,12.9,Yes,Yes,Complete,2022-09-23
+1704,Female,58,Ogun,Peri-urban,Driver,Out-of-pocket,Never,Occasional,28.0,No,Yes,None,2022-07-05
+1705,Female,31,Ogun,Rural,Driver,Out-of-pocket,Never,Occasional,19.0,Yes,Yes,Partial,2022-09-18
+1706,Female,34,Ogun,Urban,Civil servant,Private HMO,Never,Occasional,23.3,Yes,Yes,Complete,2022-02-04
+1707,Male,42,Ogun,Urban,Unemployed,Out-of-pocket,Never,Occasional,25.7,No,No,Complete,2024-01-05
+1708,Female,42,Ogun,Urban,Artisan,Private HMO,Never,None,21.7,No,Yes,Complete,2023-03-29
+1709,Male,35,Ogun,Peri-urban,Unemployed,Out-of-pocket,Former,None,25.9,No,Yes,Complete,2025-03-05
+1710,Male,30,Ogun,Peri-urban,Driver,Out-of-pocket,,None,25.8,No,Yes,None,2024-05-05
+1711,Female,73,Ogun,Urban,Teacher,Private HMO,Never,None,21.2,No,No,Partial,2022-11-22
+1712,Male,59,Oyo,Peri-urban,Housewife,Out-of-pocket,Never,None,28.5,Yes,Yes,Partial,2024-02-13
+1713,FEMALE,62,Ogun,Peri-urban,Trader,Out-of-pocket,Never,Occasional,21.5,Yes,Yes,Partial,2023-05-06
+1714,Male,80,Ogun,Urban,Civil servant,Out-of-pocket,Never,None,37.4,Yes,Yes,None,2022-12-31
+1715,Female,52,Ogun,Urban,Student,Out-of-pocket,Never,Occasional,24.9,Yes,No,None,2024-05-28
+1716,Male,7,Oyo,Rural,Student/Child,Out-of-pocket,Never,None,24.3,No,Yes,Complete,2024-05-31
+1717,Male,39,Lagos,Urban,Unemployed,Out-of-pocket,Never,None,20.4,Yes,Yes,Complete,2024-08-07
+1718,Male,9,Oyo,Urban,Student/Child,NHIA,Never,None,20.9,Yes,Yes,Complete,2022-09-15
+1719,Male,54,Ogun,Urban,Civil servant,Out-of-pocket,Former,None,23.4,No,Yes,Complete,2023-09-15
+1720,Female,83,Ogun,Peri-urban,Housewife,NHIA,Never,None,18.4,Yes,Yes,Complete,2023-09-21
+1721,Male,31,Ogun,Urban,Teacher,Out-of-pocket,Never,None,29.9,No,Yes,Complete,2023-05-16
+1722,Male,26,Ogun,Urban,Housewife,Out-of-pocket,Never,Occasional,23.3,No,Yes,Partial,2022-10-13
+1723,Male,7,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,19.4,Yes,Yes,Complete,2022-04-23
+1724,Female,74,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,Regular,30.4,Yes,Yes,Partial,2024-03-12
+1725,Female,6,Ogun,Urban,Student/Child,NHIA,Never,None,14.5,No,Yes,Complete,2023-11-24
+1726,Male,13,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,18.6,Yes,,Complete,2022-04-19
+1727,Female,12,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,14.3,No,Yes,None,2022-07-25
+1728,M,13,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,16.0,Yes,No,Complete,2024-05-01
+1729,Male,16,Lagos,Rural,Student/Child,Out-of-pocket,Never,None,17.3,Yes,Yes,Partial,2022-12-08
+1730,Male,36,Ogun,Rural,Civil servant,Private HMO,Never,Occasional,37.3,No,No,None,2022-02-20
+1731,Female,19,Lagos,Urban,Housewife,Out-of-pocket,Never,None,34.8,No,No,Complete,2022-12-25
+1732,Male,6,Ogun,Rural,Student/Child,NHIA,Never,None,21.6,No,No,Complete,2024-04-07
+1733,FEMALE,11,Oyo,Peri-urban,Student/Child,NHIA,Never,None,16.4,No,No,Complete,2024-01-05
+1734,Female,37,Lagos,Urban,Trader,Out-of-pocket,Never,Occasional,22.0,No,Yes,Complete,2023-08-12
+1735,Male,10,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,16.5,No,No,None,2023-07-20
+1736,Female,56,Other,Peri-urban,Unemployed,Private HMO,Never,None,21.4,No,Yes,None,2023-02-14
+1737,Female,8,Ogun,Urban,Student/Child,NHIA,Never,None,13.9,Yes,Yes,Complete,2024-03-22
+1738,Female,23,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,Occasional,24.2,No,Yes,Partial,2023-04-08
+1739,Female,33,Lagos,Urban,Farmer,NHIA,Never,Occasional,24.9,Yes,No,None,2024-11-12
+1740,Male,27,Ogun,Urban,Housewife,Private HMO,Current,Occasional,29.5,No,No,Complete,2022-04-24
+1741,Female,7,Ogun,Rural,Student/Child,NHIA,Never,None,22.4,No,Yes,Complete,2023-05-03
+1742,Female,6,Ogun,Peri-urban,Student/Child,NHIA,Never,None,21.4,No,Yes,None,2022-10-22
+1743,Male,47,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,Occasional,19.8,No,Yes,Partial,2022-11-18
+1744,Female,8,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,13.6,No,Yes,Complete,2022-06-01
+1745,Male,24,Ogun,Peri-urban,Unemployed,Out-of-pocket,Current,None,22.5,Yes,Yes,Complete,2024-06-02
+1746,Male,27,Ogun,Urban,Trader,Out-of-pocket,Current,None,22.2,Yes,Yes,Complete,2022-11-29
+1747,Male,16,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,62.0,Yes,No,Partial,2025-08-25
+1748,Male,18,Ogun,Peri-urban,Farmer,Out-of-pocket,Current,Occasional,26.7,No,No,Partial,2023-02-19
+1749,Female,45,Ogun,Peri-urban,Trader,Out-of-pocket,Never,None,24.4,Yes,Yes,Complete,2023-09-14
+1750,Male,58,Ogun,Peri-urban,Trader,Out-of-pocket,Never,None,27.4,No,Yes,Partial,2024-03-20
+1751,Female,30,Ogun,Urban,Housewife,Out-of-pocket,Former,None,21.0,Yes,No,Complete,2022-08-30
+1752,Female,29,Ogun,Urban,Housewife,Out-of-pocket,Never,Regular,29.0,Yes,No,Partial,2022-11-29
+1753,Male,2,Lagos,Urban,Infant/Toddler,Out-of-pocket,Never,None,16.0,No,No,Partial,2022-05-22
+1754,Female,25,Ondo,Urban,Housewife,Out-of-pocket,Never,None,23.0,Yes,,Complete,2023-04-04
+1755,Male,53,OGUN,Peri-urban,Unemployed,Out-of-pocket,Current,Occasional,21.4,Yes,Yes,Complete,2022-04-04
+1756,Male,12,Ogun,Rural,Student/Child,NHIA,,None,15.3,Yes,Yes,Complete,2023-08-06
+1757,Male,39,Lagos,Urban,Driver,Out-of-pocket,Current,Occasional,35.2,No,Yes,Partial,2023-12-24
+1758,Female,77,Ondo,Urban,Trader,Out-of-pocket,Never,Occasional,25.2,,Yes,Partial,2022-05-29
+1759,Female,10,Ogun,Peri-urban,Student/Child,Private HMO,Never,None,18.8,No,No,Complete,2022-11-07
+1760,Male,39,Ogun,Urban,Farmer,Out-of-pocket,Current,Regular,30.3,No,Yes,None,2022-08-22
+1761,Female,51,Ogun,Rural,Artisan,Out-of-pocket,Never,None,23.0,No,No,None,2025-05-19
+1762,Male,13,Ogun,Urban,Student/Child,Private HMO,Never,None,16.2,No,Yes,Complete,2022-10-22
+1763,Male,2,Ondo,Urban,Infant/Toddler,Out-of-pocket,Never,None,12.7,No,Yes,Complete,2024-07-07
+1764,Male,4,Ogun,Urban,Infant/Toddler,Private HMO,Never,None,11.0,,No,Complete,2023-02-10
+1765,Male,78,Ogun,Rural,Unemployed,Out-of-pocket,Never,None,22.4,No,No,Complete,2022-12-15
+1766,Female,6,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,18.6,Yes,Yes,None,2023-11-14
+1767,Female,11,Oyo,Peri-urban,Student/Child,Out-of-pocket,Never,None,17.4,Yes,Yes,Partial,2022-06-19
+1768,Male,4,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,17.8,No,Yes,Complete,2024-02-21
+1769,Female,12,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,12.7,No,Yes,Complete,2024-07-20
+1770,Female,45,Ogun,Rural,Student,Out-of-pocket,Never,Occasional,26.4,No,No,Complete,2022-04-09
+1771,Female,9,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,22.2,No,Yes,Complete,2022-12-01
+1772,Female,19,Ogun,Urban,Farmer,Out-of-pocket,Never,Occasional,24.1,Yes,Yes,Complete,2023-02-22
+1773,Female,20,Ogun,Peri-urban,Trader,Out-of-pocket,,None,26.8,Yes,Yes,None,2024-04-16
+1774,Female,57,Other,Rural,Artisan,Out-of-pocket,Never,Occasional,35.4,Yes,No,Partial,2023-01-24
+1775,Male,14,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,15.5,Yes,Yes,None,2023-07-05
+1776,Female,53,Ogun,Urban,Housewife,Out-of-pocket,Never,None,17.0,Yes,Yes,Complete,2022-02-06
+1777,Male,54,Ogun,Rural,Driver,NHIA,Never,None,21.4,No,Yes,Complete,2025-06-19
+1778,Female,4,Ogun,Peri-urban,Infant/Toddler,Private HMO,Never,None,16.4,Yes,Yes,None,2023-03-23
+1779,Male,51,Ogun,Rural,Civil servant,Out-of-pocket,Never,None,17.1,Yes,Yes,Complete,2022-12-13
+1780,Female,49,Lagos,Peri-urban,Farmer,NHIA,Never,None,28.6,No,Yes,Complete,2022-10-28
+1781,Female,38,Ogun,Peri-urban,Trader,Out-of-pocket,Never,None,28.2,Yes,Yes,None,2023-04-02
+1782,Female,68,Ogun,Urban,Farmer,Out-of-pocket,Never,Occasional,36.0,No,Yes,Partial,2022-06-04
+1783,Female,23,Ogun,Urban,Unemployed,Out-of-pocket,Never,Regular,30.9,Yes,Yes,None,2025-03-06
+1784,Female,41,Ogun,Peri-urban,Housewife,NHIA,Never,Occasional,27.4,No,Yes,Complete,2023-04-22
+1785,Male,71,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,Occasional,32.6,Yes,Yes,Partial,2024-05-25
+1786,Male,33,Ogun,Rural,Teacher,Out-of-pocket,Never,None,28.3,No,No,Complete,2022-01-28
+1787,Female,45,Ogun,Peri-urban,Trader,NHIA,Never,None,23.1,No,Yes,Complete,2024-02-16
+1788,Female,16,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,12.0,No,,Complete,2022-05-25
+1789,Male,,Lagos,Peri-urban,Artisan,Out-of-pocket,Never,None,22.5,Yes,No,None,2024-09-21
+1790,Male,61,Oyo,Peri-urban,Unemployed,Out-of-pocket,Current,None,25.3,No,Yes,Complete,2023-12-19
+1791,Female,0,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,14.3,No,No,Partial,2022-03-21
+1792,Male,35,Ogun State,Peri-urban,Teacher,NHIA,Never,None,14.4,No,Yes,None,2023-07-31
+1793,Female,15,Lagos,Peri-urban,Student/Child,Out-of-pocket,Never,None,19.4,No,Yes,Partial,2024-01-24
+1794,Male,2,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,11.6,No,Yes,Complete,2022-03-07
+1795,Female,11,Ogun,Peri-urban,Student/Child,NHIA,Never,None,11.7,Yes,No,Partial,2025-06-16
+1796,Female,27,Ogun,Peri-urban,Driver,Out-of-pocket,Never,None,34.0,Yes,No,Complete,2023-07-07
+1797,Female,3,Lagos,Rural,Infant/Toddler,Out-of-pocket,Never,None,21.7,No,No,Complete,2023-01-30
+1798,Male,12,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,19.7,Yes,Yes,Complete,2022-09-07
+1799,Female,58,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,None,16.0,,Yes,Partial,2022-03-26
+1800,Male,59,Ogun,Peri-urban,Unemployed,Out-of-pocket,Current,Occasional,29.1,No,No,Partial,2022-05-31
+1801,Male,48,Ogun,Peri-urban,Trader,Out-of-pocket,Former,Occasional,21.0,Yes,Yes,None,2023-03-12
+1802,Male,17,Ogun,Urban,Student/Child,NHIA,Never,None,,Yes,Yes,Complete,2022-05-21
+1803,Female,79,Ogun,Rural,Trader,Private HMO,Never,Occasional,,No,No,Complete,2025-01-29
+1804,Female,38,Ogun,Rural,Housewife,Out-of-pocket,Never,Regular,17.5,Yes,Yes,Complete,2022-01-15
+1805,Female,4,Ondo,Peri-urban,Infant/Toddler,Out-of-pocket,,None,16.3,No,No,None,2022-05-25
+1806,Male,10,Lagos,Peri-urban,Student/Child,Out-of-pocket,Never,None,21.9,Yes,No,None,2023-10-27
+1807,Male,51,Ogun,Urban,Farmer,Private HMO,Former,None,30.8,No,Yes,None,2023-10-18
+1808,Female,12,Other,Peri-urban,Student/Child,Out-of-pocket,Never,None,21.0,No,Yes,Complete,2022-02-24
+1809,Male,21,Ogun,Urban,Farmer,Private HMO,Never,None,21.1,No,Yes,Complete,2022-07-07
+1810,Female,88,Lagos,Peri-urban,Housewife,NHIA,Never,None,18.8,No,Yes,Partial,2023-01-15
+1811,Female,14,Ogun,Urban,Student/Child,NHIA,Never,None,15.9,Yes,Yes,Complete,2022-06-26
+1812,Female,4,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,19.1,Yes,Yes,Complete,2023-11-05
+1813,Male,76,Ogun,Urban,Driver,Out-of-pocket,Never,Occasional,11.5,No,No,Complete,2022-11-28
+1814,Female,32,Ogun,Peri-urban,Teacher,NHIA,Never,Occasional,23.9,No,Yes,Complete,2024-03-19
+1815,Female,8,Ogun,Peri-urban,Student/Child,NHIA,Never,None,19.5,Yes,Yes,Complete,2023-12-30
+1816,Male,71,Ogun,Urban,Trader,Out-of-pocket,Never,None,26.3,No,Yes,None,2023-02-27
+1817,Female,88,Ogun,Urban,Farmer,Out-of-pocket,Never,None,26.3,Yes,Yes,Partial,2022-11-07
+1818,Female,18,Ogun,Rural,Civil servant,Out-of-pocket,Never,None,23.6,Yes,No,Partial,2022-10-13
+1819,Female,62,Ogun,Peri-urban,Teacher,NHIA,Never,Regular,20.0,No,Yes,Complete,2022-06-25
+1820,Female,17,Other,Urban,Student/Child,Out-of-pocket,Never,None,16.7,Yes,Yes,Partial,2023-06-27
+1821,Female,10,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,21.2,No,No,Complete,2022-08-05
+1822,Female,39,Osun,Urban,Driver,Out-of-pocket,Never,None,28.7,Yes,Yes,Complete,2024-02-08
+1823,Male,34,Ogun,Peri-urban,Trader,NHIA,Current,Occasional,29.1,Yes,No,Complete,2023-07-01
+1824,Female,61,Ogun,Peri-urban,Driver,Out-of-pocket,Never,Occasional,25.9,No,No,Complete,2022-03-09
+1825,Male,45,Ogun,Urban,Trader,Out-of-pocket,Never,None,31.2,No,Yes,None,2023-03-08
+1826,Female,11,Ogun,Peri-urban,Student/Child,NHIA,Never,None,15.2,Yes,Yes,None,2023-01-01
+1827,Female,21,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,None,18.0,No,Yes,Complete,2022-11-21
+1828,Female,5,Oyo,Peri-urban,Student/Child,Out-of-pocket,Never,None,20.3,No,No,Partial,2022-08-31
+1829,Female,51,Ogun,Urban,Civil servant,Out-of-pocket,,Occasional,26.2,Yes,No,Complete,2023-07-12
+1830,Female,38,Lagos,Urban,Farmer,Out-of-pocket,Never,Occasional,28.1,Yes,No,Complete,2022-06-04
+1831,Female,,Ogun,Urban,Teacher,Out-of-pocket,Never,None,18.9,Yes,Yes,Partial,2022-07-15
+1832,Male,17,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,15.5,No,Yes,Partial,2023-01-01
+1833,Male,37,Ogun,Urban,Farmer,NHIA,Current,None,29.2,No,No,Partial,2023-03-23
+1834,Female,47,Other,Urban,Civil servant,Out-of-pocket,,None,24.0,No,No,Complete,2023-10-25
+1835,Male,59,Ogun,Urban,Student,NHIA,,Regular,20.6,Yes,Yes,Complete,2025-02-13
+1836,Male,38,Ogun,Peri-urban,Driver,Out-of-pocket,Current,Regular,31.1,No,No,Complete,2022-09-30
+1837,Male,46,Ogun,Urban,Artisan,Private HMO,Never,Occasional,19.8,Yes,Yes,Complete,2022-03-14
+1838,Female,66,Ogun,Peri-urban,Driver,Out-of-pocket,Never,None,,Yes,,Complete,2024-06-10
+1839,Female,23,Other,Urban,Housewife,Out-of-pocket,Never,Regular,22.3,Yes,Yes,Complete,2023-08-08
+1840,Female,22,Ondo,Peri-urban,Teacher,NHIA,Former,Occasional,34.4,No,No,Complete,2023-04-16
+1841,Female,3,Lagos,Urban,Infant/Toddler,Private HMO,Never,None,,No,Yes,Complete,2022-08-16
+1842,Female,47,Other,Peri-urban,Civil servant,Out-of-pocket,Never,None,33.7,Yes,Yes,Partial,2022-10-08
+1843,Male,32,Lagos,Peri-urban,Civil servant,NHIA,Former,None,21.7,No,No,Complete,2023-05-07
+1844,Male,26,Ogun,Urban,Driver,Out-of-pocket,Never,Occasional,,No,Yes,Complete,2023-05-17
+1845,Female,10,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,13.8,No,Yes,None,2022-12-10
+1846,Female,82,Ogun,Urban,Trader,Out-of-pocket,Never,Occasional,28.9,No,Yes,None,2023-03-19
+1847,Female,22,Ogun,Peri-urban,Driver,Out-of-pocket,Never,None,,Yes,No,Complete,2023-08-13
+1848,Female,63,Ogun,Urban,Artisan,Private HMO,Never,Occasional,23.0,Yes,,Complete,2023-08-09
+1849,Male,2,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,19.3,No,Yes,Complete,2022-07-23
+1850,Female,69,Other,Urban,Farmer,Out-of-pocket,Never,None,32.0,Yes,Yes,None,2022-12-30
+1851,Male,5,Other,Rural,Student/Child,Out-of-pocket,Never,None,20.3,No,Yes,Complete,2023-02-20
+1852,Male,11,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,14.8,Yes,,Complete,2023-02-07
+1853,Male,41,Lagos,Peri-urban,Artisan,Out-of-pocket,Current,Occasional,24.4,No,Yes,Partial,2024-04-11
+1854,Male,67,Ogun,Urban,Housewife,NHIA,Never,None,26.6,No,No,Partial,2022-12-05
+1855,Female,3,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,15.6,No,Yes,Complete,2022-03-24
+1856,Female,16,Ogun,Urban,Student/Child,NHIA,Never,None,12.8,No,Yes,Complete,2023-06-26
+1857,Female,60,Ogun,Rural,Housewife,NHIA,Never,Occasional,24.1,No,Yes,Complete,2022-08-21
+1858,Male,60,Ogun,Peri-urban,Trader,Out-of-pocket,Never,None,26.3,Yes,No,Complete,2023-12-30
+1859,Female,17,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,16.8,Yes,Yes,Complete,2022-08-05
+1860,Male,31,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,Occasional,33.7,No,No,None,2025-03-24
+1861,Female,43,Ogun,Urban,Student,Private HMO,Never,None,30.8,Yes,No,Partial,2022-06-13
+1862,Female,45,Ondo,Urban,Student,Private HMO,Never,None,27.0,Yes,Yes,Partial,2022-10-27
+1863,Female,61,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,None,21.5,Yes,No,Partial,2023-01-25
+1864,Male,31,Ogun,Urban,Driver,Out-of-pocket,Never,None,21.2,Yes,No,Complete,2022-11-30
+1865,Female,7,Ogun,Urban,Student/Child,NHIA,Never,None,18.4,Yes,No,Complete,2022-08-30
+1866,Female,91,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,20.2,,No,Partial,2022-04-08
+1867,Female,45,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,26.1,No,Yes,Complete,2023-04-04
+1868,Male,60,Ogun,Rural,Unemployed,Out-of-pocket,Never,None,27.4,No,Yes,Complete,2023-06-27
+1869,Male,2,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,25.0,Yes,Yes,Complete,2024-01-25
+1870,Female,14,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,11.5,No,No,Partial,2024-04-06
+1871,Male,48,Ogun,Peri-urban,Driver,NHIA,Current,Occasional,21.4,Yes,,Partial,2023-02-21
+1872,Female,6,Ogun State,Rural,Student/Child,Out-of-pocket,Never,None,13.6,Yes,No,Complete,2022-04-08
+1873,Male,91,Ogun,Urban,Driver,Out-of-pocket,Current,None,21.8,No,Yes,Complete,2023-05-12
+1874,Female,18,Ogun,Peri-urban,Student,NHIA,Never,None,32.4,No,Yes,None,2024-10-28
+1875,Female,52,Ogun,Peri-urban,Teacher,NHIA,Never,Occasional,25.5,No,No,Complete,2023-07-22
+1876,Male,73,Ogun,Rural,Housewife,Out-of-pocket,Never,None,22.8,No,,Complete,2023-06-13
+1877,Female,38,Ogun,Urban,Student,Out-of-pocket,Never,Regular,26.1,Yes,Yes,Partial,2024-11-01
+1878,Female,24,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,Occasional,29.0,Yes,No,Partial,2023-08-09
+1879,Male,55,Ogun,Peri-urban,Student,Out-of-pocket,Never,None,23.7,Yes,No,Complete,2024-08-10
+1880,Male,28,Ogun,Urban,Farmer,Out-of-pocket,Former,Occasional,30.2,No,Yes,Complete,2022-12-30
+1881,Female,26,Ogun,Rural,Trader,NHIA,Never,None,18.9,No,Yes,None,2022-08-25
+1882,Male,59,Ogun,Urban,Trader,Out-of-pocket,Never,Regular,31.6,No,Yes,Complete,2022-09-25
+1883,Male,85,Ogun,Urban,Driver,Out-of-pocket,Never,Regular,25.5,Yes,Yes,None,2024-12-22
+1884,Female,16,Lagos,Peri-urban,Student/Child,Out-of-pocket,Never,None,18.6,No,No,Partial,2025-10-11
+1885,Male,6,Osun,Urban,Student/Child,Private HMO,Never,None,18.8,No,Yes,None,2022-05-12
+1886,Female,24,Other,Urban,Civil servant,NHIA,,None,,No,Yes,Complete,2025-07-30
+1887,Male,28,Ogun,Urban,Unemployed,Out-of-pocket,Former,None,16.8,No,No,Complete,2022-08-28
+1888,Female,3,Ogun,Urban,Infant/Toddler,Private HMO,Never,None,17.4,Yes,No,Complete,2022-01-15
+1889,Female,2,Ogun,Peri-urban,Infant/Toddler,NHIA,Never,None,14.1,No,Yes,Complete,2022-07-05
+1890,Female,45,Ogun,Rural,Driver,Out-of-pocket,Never,None,20.5,No,Yes,Complete,2023-09-04
+1891,Female,19,Ogun,Peri-urban,Trader,Out-of-pocket,Never,Occasional,17.4,No,No,Complete,2024-04-16
+1892,Male,74,Ogun,Urban,Civil servant,Out-of-pocket,Never,Occasional,,No,Yes,Complete,2023-07-15
+1893,Male,3,Ogun,Peri-urban,Infant/Toddler,NHIA,Never,None,13.4,Yes,No,Partial,2023-04-20
+1894,Female,4,Ogun,Rural,Infant/Toddler,NHIA,Never,None,18.2,Yes,No,Complete,2024-08-30
+1895,Female,54,Ogun,Peri-urban,Farmer,Out-of-pocket,,Occasional,24.8,No,No,Complete,2024-10-22
+1896,Female,85,Ogun,Urban,Farmer,Out-of-pocket,Never,Occasional,30.9,No,No,Complete,2024-09-15
+1897,Female,23,Osun,Urban,Housewife,NHIA,Never,Regular,32.0,Yes,Yes,Partial,2022-08-04
+1898,Female,13,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,19.1,Yes,No,Complete,2023-09-05
+1899,Male,8,Ogun,Rural,Student/Child,NHIA,Never,None,,No,Yes,Partial,2024-11-08
+1900,Male,23,OSUN,Urban,Driver,NHIA,Never,None,21.0,Yes,No,Complete,2024-02-02
+1901,Female,32,Ogun,Rural,Driver,Private HMO,,None,29.1,Yes,Yes,Partial,2025-03-16
+1902,Female,28,Ogun,Urban,Teacher,Out-of-pocket,Never,None,23.1,No,No,Partial,2023-01-13
+1903,Male,9,Ogun,Urban,Student/Child,NHIA,Never,None,,Yes,Yes,Complete,2024-08-26
+1904,Female,34,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,None,26.6,Yes,No,Partial,2023-08-17
+1905,Female,82,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,Occasional,33.7,Yes,No,None,2022-07-06
+1906,FEMALE,,Lagos,Urban,Student,Out-of-pocket,Never,None,,Yes,Yes,Complete,2023-06-09
+1907,Female,22,LAGOS,Rural,Housewife,NHIA,Never,None,31.0,No,Yes,Complete,2022-07-18
+1908,Female,2,Lagos,Rural,Infant/Toddler,NHIA,Never,None,15.3,No,Yes,None,2025-10-03
+1909,Male,21,Other,Urban,Student,NHIA,Never,Occasional,25.0,No,Yes,None,2022-09-07
+1910,Female,39,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,None,23.9,No,No,Partial,2022-08-24
+1911,Male,46,Lagos,Peri-urban,Artisan,Out-of-pocket,Never,Regular,17.7,Yes,Yes,Complete,2022-08-22
+1912,Female,63,Ogun,Peri-urban,Driver,NHIA,Never,None,33.2,No,No,Complete,2022-09-15
+1913,Male,72,Ogun,Rural,Artisan,Out-of-pocket,Never,None,29.4,No,No,None,2023-05-08
+1914,Female,90,Lagos,Peri-urban,Teacher,Out-of-pocket,Never,None,23.7,No,No,Partial,2022-12-12
+1915,Female,,Lagos,Urban,Housewife,NHIA,Never,Occasional,32.3,Yes,Yes,Complete,2022-04-08
+1916,Female,89,Ondo,Urban,Driver,NHIA,Never,None,22.2,No,Yes,Complete,2025-07-29
+1917,Female,9,Ogun,Rural,Student/Child,NHIA,Never,None,12.8,No,Yes,Partial,2023-12-20
+1918,Female,5,Ogun,Rural,Student/Child,NHIA,Never,None,14.8,No,No,Partial,2023-04-28
+1919,Male,32,Ogun,Urban,Farmer,Out-of-pocket,Never,None,18.9,Yes,Yes,None,2023-01-05
+1920,Female,25,Ogun,Urban,Student,NHIA,Never,Occasional,24.5,Yes,Yes,Complete,2024-11-07
+1921,Female,1,Lagos,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,19.4,No,Yes,Complete,2024-07-14
+1922,Female,50,Lagos,Urban,Farmer,Out-of-pocket,Never,None,27.5,Yes,Yes,Complete,2023-04-20
+1923,Male,57,Ogun,Urban,Artisan,Out-of-pocket,Never,None,29.9,No,Yes,Complete,2023-08-13
+1924,Male,39,Ogun,Rural,Housewife,Out-of-pocket,Never,None,28.5,No,No,Complete,2022-03-12
+1925,Male,6,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,16.6,No,No,Complete,2023-01-03
+1926,Male,26,Ogun,Rural,Unemployed,Out-of-pocket,Never,None,21.4,No,Yes,Complete,2022-05-28
+1927,Male,2,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,20.3,Yes,Yes,Complete,2022-08-12
+1928,Male,42,Ondo,Urban,Housewife,Out-of-pocket,Never,None,17.7,No,Yes,None,2022-06-30
+1929,Female,26,Ogun,Rural,Student,NHIA,Never,None,,No,No,Complete,2025-03-18
+1930,Male,50,Other,Urban,Artisan,Out-of-pocket,Former,Occasional,18.2,No,Yes,Complete,2023-02-17
+1931,Male,15,Ogun,Urban,Student/Child,Private HMO,Never,None,14.3,Yes,No,Partial,2022-01-16
+1932,Female,18,Lagos,Rural,Student,Out-of-pocket,Never,Occasional,18.6,Yes,Yes,Complete,2022-06-10
+1933,Male,32,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,Occasional,21.7,Yes,No,Complete,2023-02-18
+1934,Female,50,Ogun,Rural,Driver,Out-of-pocket,Never,None,25.6,Yes,No,None,2022-12-16
+1935,Female,56,Ogun,Urban,Student,Out-of-pocket,Never,None,22.8,No,Yes,Partial,2024-04-21
+1936,Female,3,Lagos,Rural,Infant/Toddler,Private HMO,Never,None,14.8,No,No,Complete,2022-10-17
+1937,Male,78,Ondo,Peri-urban,Farmer,Out-of-pocket,Current,None,26.7,Yes,No,None,2023-04-18
+1938,Male,0,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,22.7,No,Yes,None,2023-06-23
+1939,Female,86,Ogun,Rural,Unemployed,Out-of-pocket,Never,Occasional,24.8,No,,None,2022-12-30
+1940,Female,13,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,16.6,Yes,Yes,Complete,2022-12-31
+1941,Female,29,Lagos,Peri-urban,Student,NHIA,Never,None,30.2,No,No,Partial,2023-03-18
+1942,Female,55,Ogun,Peri-urban,Housewife,Out-of-pocket,Never,Regular,19.6,No,Yes,Complete,2025-03-09
+1943,Male,1,Ogun,Peri-urban,Infant/Toddler,NHIA,Never,None,17.4,No,Yes,Complete,2022-03-22
+1944,Female,30,Ogun,Rural,Artisan,Out-of-pocket,Never,Regular,28.0,Yes,,Complete,2024-09-26
+1945,Female,26,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,Occasional,27.3,No,No,None,2024-01-01
+1946,Female,11,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,22.4,Yes,No,Complete,2024-10-06
+1947,Male,50,Lagos,Urban,Unemployed,Out-of-pocket,Never,None,29.4,No,Yes,None,2022-05-05
+1948,F,46,Lagos,Rural,Farmer,Out-of-pocket,Never,None,20.9,No,No,None,2023-03-03
+1949,Male,63,Lagos,Rural,Farmer,Out-of-pocket,Never,Regular,32.3,,No,Complete,2023-05-06
+1950,Female,36,Ondo,Rural,Student,Out-of-pocket,Never,None,28.3,No,Yes,Complete,2024-10-22
+1951,Female,16,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,14.7,No,Yes,None,2023-03-21
+1952,Male,14,OTHER,Urban,Student/Child,Out-of-pocket,Never,None,17.7,No,No,Complete,2023-07-11
+1953,Female,1,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,12.1,Yes,No,Partial,2022-11-05
+1954,Male,10,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,19.1,No,Yes,Complete,2022-08-22
+1955,Female,76,Lagos,Urban,Unemployed,NHIA,Never,None,24.4,No,Yes,Complete,2022-05-31
+1956,Male,89,Ogun,Peri-urban,Housewife,Private HMO,,None,19.5,Yes,No,Complete,2022-09-11
+1957,Male,48,Ogun,Urban,Artisan,Private HMO,Current,Regular,18.2,No,No,Complete,2023-04-12
+1958,Male,36,Ogun,Peri-urban,Housewife,NHIA,Current,None,28.4,No,Yes,None,2024-01-03
+1959,Female,33,Ogun,Urban,Student,Out-of-pocket,Never,Regular,27.0,Yes,Yes,Complete,2022-07-04
+1960,Male,31,Ondo,Urban,Housewife,NHIA,Never,Regular,26.0,No,Yes,Complete,2023-02-26
+1961,Male,27,Ogun,Urban,Farmer,Out-of-pocket,Never,None,26.9,No,No,Partial,2022-03-30
+1962,Female,25,Ogun,Rural,Housewife,NHIA,Never,None,22.3,No,No,None,2022-07-16
+1963,Female,0,Ogun,Peri-urban,Infant/Toddler,Private HMO,Never,None,16.4,No,Yes,Complete,2022-03-15
+1964,Male,12,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,18.0,No,No,Partial,2023-03-14
+1965,Female,67,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,Regular,31.6,Yes,No,Complete,2023-02-07
+1966,Male,23,Ogun,Urban,Student,Out-of-pocket,Never,Regular,24.0,Yes,Yes,None,2023-04-04
+1967,Male,89,Ogun,Urban,Student,Out-of-pocket,Never,Regular,22.8,Yes,No,Partial,2024-01-15
+1968,Female,4,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,16.0,Yes,No,None,2022-07-02
+1969,Male,22,Ogun,Urban,Teacher,Out-of-pocket,Former,None,31.1,,Yes,Partial,2025-03-26
+1970,Male,1,Ogun,Peri-urban,Infant/Toddler,NHIA,Never,None,20.4,Yes,Yes,None,2023-01-02
+1971,Female,32,Lagos,Rural,Driver,NHIA,Never,Regular,22.7,Yes,Yes,Complete,2022-04-09
+1972,Male,3,Ogun,Rural,Infant/Toddler,Out-of-pocket,Never,None,15.2,Yes,Yes,Partial,2024-01-27
+1973,Female,4,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,14.8,Yes,Yes,Partial,2022-03-27
+1974,Female,83,OTHER,Peri-urban,Student,Out-of-pocket,Never,None,27.8,No,Yes,Complete,2022-10-12
+1975,Male,32,Ogun,Urban,Farmer,Out-of-pocket,Never,None,25.0,No,Yes,None,2022-12-23
+1976,Female,63,Ogun,Urban,Driver,NHIA,Never,None,29.1,Yes,No,Partial,2022-04-17
+1977,Male,17,Oyo,Peri-urban,Student/Child,Out-of-pocket,Never,None,19.5,Yes,No,None,2023-02-14
+1978,Female,19,OGUN,Peri-urban,Farmer,Out-of-pocket,Never,Occasional,30.5,Yes,Yes,Complete,2022-10-10
+1979,Female,21,Lagos,Peri-urban,Farmer,Out-of-pocket,Never,Occasional,27.4,No,Yes,None,2023-02-03
+1980,Female,5,Lagos,Urban,Student/Child,Private HMO,Never,None,21.7,No,Yes,Complete,2022-11-19
+1981,Male,72,Other,Rural,Trader,Out-of-pocket,Never,Occasional,14.6,No,Yes,None,2022-03-20
+1982,Male,43,Other,Rural,Trader,NHIA,Never,None,19.1,No,No,Complete,2022-06-27
+1983,Male,62,Ogun,Peri-urban,Trader,Out-of-pocket,Never,Occasional,23.6,Yes,No,Partial,2022-08-28
+1984,Male,32,Lagos,Rural,Farmer,Private HMO,Current,None,31.1,No,No,Complete,2022-10-17
+1985,Male,11,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,21.8,No,Yes,Partial,2023-09-20
+1986,Male,88,Ogun,Peri-urban,Farmer,Private HMO,Never,None,24.6,No,Yes,Complete,2022-11-19
+1987,Female,20,Ogun,Rural,Housewife,Out-of-pocket,Never,None,22.3,No,No,None,2022-08-16
+1988,Male,11,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,14.1,No,No,None,2022-12-08
+1989,Male,30,Ogun,Rural,Farmer,Out-of-pocket,Never,Occasional,30.0,No,No,Complete,2023-04-15
+1990,Male,64,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,Occasional,22.6,No,Yes,None,2022-10-27
+1991,Female,58,Ogun,Rural,Civil servant,Out-of-pocket,Never,None,40.9,No,Yes,Partial,2025-03-28
+1992,Female,42,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,None,21.7,Yes,Yes,Complete,2024-08-04
+1993,Male,49,Ondo,Urban,Civil servant,Out-of-pocket,Never,Occasional,36.4,Yes,Yes,Complete,2024-07-17
+1994,Female,2,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,12.1,Yes,Yes,Complete,2021-12-30
+1995,Female,85,Lagos,Peri-urban,Driver,Out-of-pocket,Never,None,20.2,No,Yes,Complete,2022-11-08
+1996,Male,16,Oyo,Peri-urban,Student/Child,Out-of-pocket,Never,None,20.0,Yes,Yes,Complete,2023-05-11
+1997,Female,61,Lagos,Peri-urban,Artisan,Out-of-pocket,Never,None,29.5,Yes,Yes,Complete,2022-11-16
+1998,female,14,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,15.8,No,Yes,Complete,2022-08-22
+1999,Female,76,Oyo,Peri-urban,Civil servant,NHIA,Never,None,29.9,No,No,None,2023-02-01
+2000,Female,33,Lagos,Urban,Unemployed,Out-of-pocket,Never,Occasional,29.7,Yes,Yes,Complete,2024-02-19
+2001,Male,12,Lagos,Urban,Student/Child,NHIA,Never,None,16.8,Yes,Yes,None,2023-01-01
+2002,Male,38,Ondo,Peri-urban,Artisan,Private HMO,Never,Occasional,25.4,Yes,Yes,None,2022-05-07
+2003,Male,2,Ogun,Peri-urban,Infant/Toddler,NHIA,Never,None,15.3,No,Yes,Partial,2023-01-15
+2004,Male,14,Ogun,Peri-urban,Student/Child,NHIA,Never,None,15.2,Yes,Yes,Complete,2025-06-15
+2005,Male,47,Ondo,Peri-urban,Housewife,Out-of-pocket,,Regular,62.0,No,Yes,Complete,2022-06-04
+2006,Female,26,Ogun,Peri-urban,Student,Out-of-pocket,Never,Occasional,15.7,No,No,None,2022-03-29
+2007,Male,81,Lagos,Peri-urban,Housewife,NHIA,Never,None,,Yes,No,Partial,2023-01-14
+2008,Female,27,Ogun,Rural,Unemployed,Out-of-pocket,Former,None,25.0,No,No,None,2025-04-06
+2009,Female,52,Ogun State,Urban,Trader,Out-of-pocket,Never,Occasional,18.8,Yes,Yes,Complete,2022-12-27
+2010,Male,25,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,Occasional,23.8,Yes,,Partial,2022-06-25
+2011,Male,56,ogun state,Peri-urban,Driver,Out-of-pocket,Never,Occasional,23.9,No,Yes,Complete,2022-12-08
+2012,Female,23,Other,Urban,Student,Out-of-pocket,Never,Occasional,35.5,No,Yes,Partial,2025-10-24
+2013,Male,34,Ogun,Peri-urban,Artisan,Out-of-pocket,Never,Regular,26.6,Yes,Yes,Partial,2023-12-21
+2014,Female,78,Lagos,Peri-urban,Artisan,Out-of-pocket,Never,Regular,30.9,No,No,Complete,2022-11-11
+2015,Female,29,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,Occasional,24.9,Yes,,Complete,2022-10-29
+2016,Female,6,Other,Peri-urban,Student/Child,Out-of-pocket,Never,None,15.6,No,Yes,Complete,2025-04-04
+2017,Female,50,Ogun,Urban,Unemployed,Out-of-pocket,Never,Regular,29.0,Yes,Yes,Complete,2023-02-26
+2018,Male,63,Ogun,Urban,Farmer,Out-of-pocket,Never,None,22.1,No,Yes,Complete,2022-06-03
+2019,Female,1,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,19.5,Yes,Yes,Complete,2022-11-20
+2020,Female,37,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,20.0,Yes,Yes,Complete,2023-05-15
+2021,Female,79,Other,Peri-urban,Trader,Out-of-pocket,Never,None,25.9,Yes,Yes,Partial,2024-02-21
+2022,Male,57,Other,Rural,Farmer,Out-of-pocket,Never,None,31.0,,No,Partial,2024-01-11
+2023,Male,81,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,None,30.4,Yes,No,Complete,2023-04-22
+2024,Male,16,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,24.0,No,Yes,Complete,2022-08-18
+2025,Female,52,Ogun,Urban,Driver,Out-of-pocket,Never,None,34.5,Yes,Yes,Partial,2022-06-26
+2026,Male,24,OGUN,Urban,Farmer,Out-of-pocket,Never,None,14.9,Yes,Yes,Complete,2023-05-28
+2027,Male,71,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,Occasional,19.3,Yes,No,Complete,2022-11-18
+2028,Female,19,Ogun,Urban,Civil servant,Out-of-pocket,Never,Regular,16.1,Yes,Yes,Complete,2023-09-25
+2029,Female,42,Ogun,Peri-urban,Artisan,NHIA,Never,Regular,28.8,Yes,Yes,None,2022-12-21
+2030,Female,23,Ondo,Peri-urban,Civil servant,Out-of-pocket,Never,None,21.9,Yes,Yes,Complete,2024-05-23
+2031,Female,18,Ogun,Peri-urban,Driver,NHIA,,None,,Yes,Yes,None,2023-08-18
+2032,Female,43,Ogun,Urban,Trader,Out-of-pocket,Never,Occasional,24.4,Yes,Yes,Complete,2023-10-02
+2033,Female,21,Ogun,Urban,Trader,NHIA,Never,None,27.5,,Yes,Complete,2023-05-21
+2034,Female,81,Ogun,Peri-urban,Student,Out-of-pocket,Never,Regular,17.8,No,Yes,Complete,2022-06-09
+2035,Male,17,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,18.4,No,Yes,Partial,2022-12-09
+2036,Female,61,Ogun State,Urban,Teacher,NHIA,Former,None,25.5,Yes,Yes,Complete,2023-08-20
+2037,Female,35,Ogun,Rural,Driver,Out-of-pocket,Never,None,31.7,No,Yes,Partial,2023-02-26
+2038,Male,27,Lagos,Peri-urban,Driver,Out-of-pocket,Former,None,25.4,No,Yes,None,2023-04-19
+2039,Female,30,Ondo,Peri-urban,Student,NHIA,Never,None,21.4,No,No,Complete,2022-10-22
+2040,Female,12,Osun,Urban,Student/Child,Out-of-pocket,Never,None,22.9,No,Yes,Complete,2024-02-19
+2041,Female,14,Ogun,Urban,Student/Child,NHIA,Never,None,15.9,Yes,Yes,Partial,2024-02-11
+2042,Female,64,Ogun,Urban,Artisan,NHIA,Never,Occasional,21.7,No,Yes,Complete,2025-08-02
+2043,Female,53,Ogun,Urban,Unemployed,NHIA,Never,None,19.5,No,Yes,Partial,2022-12-01
+2044,Female,40,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,16.6,No,Yes,None,2023-03-30
+2045,F,13,Other,Peri-urban,Student/Child,Out-of-pocket,Never,None,23.7,No,Yes,Complete,2022-12-30
+2046,Male,25,Other,Rural,Trader,Out-of-pocket,Never,None,20.5,No,No,Complete,2022-10-20
+2047,Male,4,Ogun,Rural,Infant/Toddler,Out-of-pocket,Never,None,15.3,No,No,Partial,2022-12-05
+2048,Female,56,Ogun,Urban,Farmer,Out-of-pocket,Never,Occasional,19.2,No,No,Complete,2023-04-24
+2049,Female,55,Ogun,Urban,Teacher,Out-of-pocket,Former,Occasional,26.5,No,Yes,Complete,2024-09-16
+2050,Female,7,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,12.2,Yes,Yes,Complete,2022-11-29
+2051,Male,44,Other,Rural,Housewife,Out-of-pocket,Never,None,37.1,Yes,No,Complete,2022-01-20
+2052,Male,0,Ogun,Rural,Infant/Toddler,NHIA,Never,None,13.3,No,No,Complete,2023-01-10
+2053,Female,23,Ogun,Urban,Housewife,NHIA,Never,Occasional,26.3,Yes,Yes,Partial,2023-05-26
+2054,Female,5,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,15.9,No,Yes,Complete,2022-09-07
+2055,female,18,Ogun,Urban,Farmer,Out-of-pocket,Never,None,20.1,No,Yes,Complete,2022-06-18
+2056,Male,54,Ogun,Rural,Civil servant,NHIA,Never,Occasional,26.0,Yes,Yes,None,2025-11-11
+2057,Male,75,Oyo,Peri-urban,Housewife,Out-of-pocket,Never,None,29.5,No,Yes,Complete,2023-07-22
+2058,Female,0,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,18.8,Yes,Yes,Complete,2022-12-25
+2059,Male,25,Ogun,Peri-urban,Farmer,Private HMO,Never,Occasional,32.7,Yes,Yes,None,2023-02-22
+2060,Female,57,Ogun,Urban,Artisan,NHIA,Former,None,14.2,Yes,Yes,Complete,2023-06-25
+2061,Male,78,Ogun,Peri-urban,Teacher,NHIA,Never,Occasional,21.1,Yes,No,None,2022-12-05
+2062,Male,54,Ogun,Urban,Unemployed,Out-of-pocket,Current,None,33.2,Yes,Yes,Partial,2022-09-20
+2063,Female,18,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,30.2,No,No,Complete,2023-03-16
+2064,Female,45,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,None,28.3,Yes,Yes,Complete,2023-04-11
+2065,Male,22,Ogun,Peri-urban,Artisan,NHIA,Never,Occasional,31.9,No,No,Complete,2023-04-10
+2066,Female,77,Lagos,Urban,Farmer,Out-of-pocket,Never,Occasional,15.5,No,Yes,None,2023-09-01
+2067,Male,22,Lagos,Rural,Unemployed,NHIA,Never,None,29.6,No,Yes,Complete,2022-10-12
+2068,Female,62,Osun,Peri-urban,Civil servant,Out-of-pocket,Former,None,31.0,No,Yes,Partial,2022-09-14
+2069,Male,7,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,16.5,No,Yes,None,2023-07-07
+2070,Female,25,Lagos,Urban,Teacher,Out-of-pocket,Never,None,39.2,No,Yes,Partial,2023-02-24
+2071,Female,59,Ogun,Peri-urban,Student,Out-of-pocket,Never,Occasional,26.5,Yes,Yes,Complete,2022-10-27
+2072,Female,51,Ogun,Urban,Farmer,Out-of-pocket,Never,None,14.1,Yes,Yes,Partial,2024-02-25
+2073,Female,20,OGUN,Urban,Student,NHIA,,None,27.5,No,Yes,Partial,2024-03-11
+2074,Female,71,Ogun,Urban,Driver,Out-of-pocket,Never,None,21.8,No,Yes,Complete,2022-01-19
+2075,Male,57,Lagos,Urban,Trader,NHIA,Never,Occasional,31.6,Yes,Yes,None,2023-03-12
+2076,Female,24,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,Occasional,28.3,No,Yes,Complete,2022-10-09
+2077,Female,28,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,Occasional,22.4,No,No,None,2022-12-15
+2078,Female,29,Other,Urban,Trader,Out-of-pocket,Never,Occasional,33.3,Yes,Yes,Complete,2024-05-16
+2079,Female,56,Ogun,Peri-urban,Trader,NHIA,Never,Regular,,Yes,Yes,Complete,2022-06-10
+2080,Male,16,Other,Urban,Student/Child,Out-of-pocket,Never,None,22.4,Yes,Yes,Partial,2024-12-03
+2081,Male,11,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,22.9,Yes,Yes,Complete,2023-11-13
+2082,Female,88,Oyo,Urban,Student,Out-of-pocket,Never,Occasional,28.2,Yes,Yes,Complete,2022-01-10
+2083,Male,84,Lagos,Peri-urban,Teacher,Out-of-pocket,Never,None,23.6,Yes,Yes,Complete,2023-11-14
+2084,Male,45,Ogun,Rural,Student,NHIA,Never,Occasional,23.8,No,Yes,None,2022-07-27
+2085,Male,79,Ogun,Peri-urban,Unemployed,Out-of-pocket,Current,Occasional,25.7,No,No,Complete,2023-04-09
+2086,Female,60,Lagos,Urban,Teacher,NHIA,Never,Occasional,20.0,Yes,Yes,Partial,2023-05-25
+2087,Female,64,Lagos,Urban,Unemployed,NHIA,Never,None,13.9,No,Yes,Partial,2022-11-27
+2088,Female,44,Ogun,Urban,Housewife,Out-of-pocket,Never,None,26.7,No,Yes,Complete,2022-06-14
+2089,Male,15,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,18.2,No,No,Complete,2024-02-12
+2090,Male,33,Ogun,Urban,Teacher,NHIA,Never,None,20.3,,Yes,Complete,2022-09-03
+2091,Female,1,Ogun,Rural,Infant/Toddler,Out-of-pocket,Never,None,17.0,No,No,None,2022-09-14
+2092,Female,50,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,None,16.9,Yes,Yes,Partial,2023-01-04
+2093,Male,39,Oyo,Peri-urban,Trader,Out-of-pocket,Never,None,27.7,Yes,Yes,None,2025-07-28
+2094,Male,36,Lagos,Rural,Student,Private HMO,Never,Occasional,24.3,No,Yes,Partial,2024-04-16
+2095,Female,32,Ogun,Urban,Teacher,Out-of-pocket,Never,Occasional,24.2,Yes,No,None,2024-09-16
+2096,Male,35,Ogun,Peri-urban,Unemployed,NHIA,Current,Regular,18.7,No,No,None,2023-05-18
+2097,Female,1,Ogun,Urban,Infant/Toddler,Private HMO,Never,None,17.7,No,Yes,Complete,2024-09-30
+2098,Female,63,Ogun,Rural,Civil servant,Out-of-pocket,Former,None,,No,No,None,2022-10-20
+2099,Female,56,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,None,25.2,Yes,Yes,Complete,2024-08-31
+2100,M,6,Ogun,Urban,Student/Child,NHIA,Never,None,15.4,,Yes,Complete,2024-06-01
+2101,Male,0,Ogun,Rural,Infant/Toddler,NHIA,Never,None,16.2,No,No,Complete,2023-04-22
+2102,FEMALE,16,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,20.0,Yes,Yes,Complete,2022-08-30
+2103,Female,42,Ogun,Urban,Teacher,Out-of-pocket,Never,None,15.9,Yes,Yes,Complete,2022-05-03
+2104,Female,59,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,Regular,21.6,Yes,No,Complete,2022-03-30
+2105,Female,0,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,18.8,No,No,Complete,2023-01-24
+2106,Female,43,Ogun,Rural,Housewife,Private HMO,Never,None,21.5,No,No,None,2023-03-05
+2107,Female,12,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,12.6,No,No,Complete,2022-11-18
+2108,Female,28,Ogun,Peri-urban,Teacher,Out-of-pocket,,None,25.9,No,Yes,Complete,2022-09-17
+2109,Female,72,Ogun,Urban,Housewife,Out-of-pocket,Never,Occasional,38.1,No,Yes,Partial,2023-03-27
+2110,Female,5,Ogun,Urban,Student/Child,Private HMO,Never,None,16.4,No,No,Partial,2024-05-27
+2111,Male,14,Other,Rural,Student/Child,Out-of-pocket,Never,None,15.1,No,No,None,2022-03-02
+2112,Female,34,Ogun,Urban,Housewife,Out-of-pocket,Never,None,18.7,Yes,Yes,Complete,2023-04-10
+2113,Male,57,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,None,32.0,No,Yes,Complete,2024-08-18
+2114,Male,78,Ogun,Urban,Artisan,Out-of-pocket,Never,Occasional,30.0,Yes,Yes,None,2022-06-30
+2115,Male,79,Lagos,Urban,Student,Out-of-pocket,Never,None,29.7,Yes,Yes,Complete,2024-12-24
+2116,Female,14,Ondo,Peri-urban,Student/Child,Private HMO,Never,None,20.0,No,No,Partial,2023-10-09
+2117,Female,2,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,15.2,No,Yes,Complete,2022-12-25
+2118,Male,46,Ogun,Peri-urban,Farmer,NHIA,Never,None,23.9,No,Yes,Complete,2022-08-14
+2119,Female,25,Ogun,Rural,Student,Out-of-pocket,,None,34.4,Yes,,None,2022-02-20
+2120,Female,78,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,28.8,Yes,Yes,Complete,2022-03-27
+2121,Female,43,Ogun,Peri-urban,Teacher,Out-of-pocket,Never,None,14.0,Yes,No,Complete,2023-09-08
+2122,Male,4,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,18.4,No,No,Partial,2022-12-03
+2123,Female,56,Other,Peri-urban,Driver,NHIA,,Regular,22.5,Yes,No,Complete,2022-12-18
+2124,Male,2,Oyo,Urban,Infant/Toddler,Out-of-pocket,Never,None,18.3,Yes,No,Complete,2022-11-14
+2125,Female,22,Ogun,Peri-urban,Driver,Out-of-pocket,Never,Occasional,27.6,No,No,Complete,2022-02-01
+2126,Female,26,Other,Urban,Civil servant,Out-of-pocket,Never,None,,No,Yes,Complete,2024-09-19
+2127,Male,17,Ogun,Rural,Student/Child,Out-of-pocket,Never,None,,No,Yes,Partial,2022-11-23
+2128,Female,54,Ogun,Rural,Civil servant,Out-of-pocket,Former,None,,Yes,,Complete,2022-05-10
+2129,Male,42,Oyo,Rural,Student,Out-of-pocket,Current,Occasional,,No,No,Complete,2022-10-24
+2130,Female,91,Ogun,Urban,Unemployed,Out-of-pocket,Never,None,,Yes,Yes,Complete,2023-06-24
+2131,Female,73,Ogun,Rural,Civil servant,Out-of-pocket,Never,None,33.3,Yes,No,None,2022-11-25
+2132,Male,32,Ogun,Urban,Trader,Private HMO,Current,Occasional,27.7,Yes,Yes,Complete,2024-03-14
+2133,Female,0,Ogun,Urban,Infant/Toddler,NHIA,Never,None,13.3,No,Yes,None,2023-03-24
+2134,Female,48,Ogun,Urban,Driver,Out-of-pocket,Never,None,31.5,No,Yes,Complete,2022-03-25
+2135,Male,65,Ogun,Urban,Artisan,Out-of-pocket,Never,None,37.2,Yes,Yes,Complete,2022-05-23
+2136,Male,25,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,Regular,30.3,Yes,Yes,Partial,2022-11-14
+2137,Male,16,Ogun,Urban,Student/Child,NHIA,Never,None,16.2,Yes,Yes,Complete,2023-02-24
+2138,Female,24,Ogun,Urban,Housewife,NHIA,Never,None,27.7,No,Yes,Partial,2022-06-09
+2139,Female,7,Lagos,Peri-urban,Student/Child,Out-of-pocket,Never,None,19.3,No,,None,2021-12-03
+2140,Male,44,Ogun,Rural,Driver,Out-of-pocket,Never,Occasional,25.6,No,Yes,None,2025-06-26
+2141,Female,21,Ogun,Peri-urban,Farmer,NHIA,Never,None,36.8,No,No,Complete,2023-02-17
+2142,Female,51,Lagos,Peri-urban,Trader,NHIA,Never,Occasional,21.6,Yes,No,Partial,2022-09-08
+2143,Male,44,Lagos,Urban,Civil servant,NHIA,Never,None,31.5,Yes,Yes,Complete,2022-11-05
+2144,Female,56,Ogun,Rural,Trader,Out-of-pocket,,None,24.8,No,Yes,Partial,2024-12-25
+2145,Female,32,Oyo,Urban,Teacher,Out-of-pocket,Never,None,17.8,No,,Complete,2022-11-18
+2146,Female,22,Lagos,Urban,Trader,Out-of-pocket,Never,Occasional,24.5,No,Yes,Complete,2023-07-20
+2147,Female,46,Ogun,Urban,Driver,NHIA,Never,Occasional,22.7,,Yes,Complete,2022-07-14
+2148,Male,63,LAGOS,Peri-urban,Housewife,Out-of-pocket,,None,28.5,Yes,Yes,Complete,2022-08-03
+2149,Male,36,Lagos,Urban,Civil servant,Out-of-pocket,Never,None,26.0,No,No,Partial,2024-10-28
+2150,Female,,Ogun,Peri-urban,Driver,NHIA,Never,None,20.2,No,No,Complete,2023-01-27
+2151,Female,6,Ogun,Urban,Student/Child,Private HMO,Never,None,18.3,Yes,Yes,Complete,2024-05-21
+2152,Female,60,Lagos,Peri-urban,Farmer,Out-of-pocket,Never,None,31.2,Yes,Yes,Partial,2022-12-05
+2153,Female,14,OTHER,Peri-urban,Student/Child,Out-of-pocket,Never,None,15.7,Yes,No,Complete,2022-12-06
+2154,Female,10,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,14.2,Yes,Yes,None,2022-08-18
+2155,Male,20,Lagos,Urban,Farmer,Out-of-pocket,Never,Regular,25.3,Yes,Yes,Complete,2022-06-27
+2156,Male,6,Lagos,Peri-urban,Student/Child,Out-of-pocket,Never,None,,No,No,Complete,2022-11-24
+2157,Female,10,Oyo,Peri-urban,Student/Child,Out-of-pocket,Never,None,11.8,Yes,Yes,Complete,2022-12-13
+2158,Male,5,Other,Urban,Student/Child,Out-of-pocket,Never,None,18.0,Yes,Yes,Complete,2025-02-26
+2159,Female,26,Ogun,Peri-urban,Student,NHIA,Never,Occasional,24.6,Yes,No,Complete,2024-05-07
+2160,Male,61,Ogun,Urban,Driver,Out-of-pocket,Never,None,17.9,Yes,Yes,Partial,2022-03-21
+2161,Female,1,Ogun,Urban,Infant/Toddler,Private HMO,Never,None,14.3,No,No,Complete,2023-02-26
+2162,Female,55,Ogun,Urban,Driver,Out-of-pocket,Never,None,23.2,Yes,Yes,None,2025-01-20
+2163,male,60,Ogun,Peri-urban,Artisan,Out-of-pocket,Current,Occasional,24.2,Yes,No,Complete,2023-11-02
+2164,Female,11,Lagos,Urban,Student/Child,Out-of-pocket,Never,None,21.6,No,No,Partial,2022-07-02
+2165,Female,11,Osun,Peri-urban,Student/Child,Out-of-pocket,Never,None,16.8,No,Yes,Complete,2023-10-21
+2166,Female,42,Ogun,Urban,Student,NHIA,Former,None,21.1,No,No,Complete,2025-11-01
+2167,Male,57,Lagos,Peri-urban,Housewife,Out-of-pocket,Never,None,23.7,Yes,No,Complete,2023-04-02
+2168,Male,15,Ogun,Urban,Student/Child,Out-of-pocket,Never,None,17.4,Yes,Yes,Complete,2023-03-13
+2169,Female,44,Ogun,Peri-urban,Civil servant,Out-of-pocket,Never,Regular,21.2,No,Yes,Partial,2024-06-24
+2170,Male,,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,13.9,Yes,Yes,Complete,2023-04-28
+2171,Male,22,Ogun,Urban,Teacher,Out-of-pocket,Never,Occasional,24.5,No,No,Complete,2024-07-24
+2172,Female,46,Ogun,Urban,Housewife,Out-of-pocket,Never,Regular,28.5,No,No,None,2022-06-10
+2173,Female,19,Lagos,Peri-urban,Student,Out-of-pocket,Never,Occasional,27.2,No,Yes,Complete,2023-09-15
+2174,Female,41,Ogun,Rural,Driver,NHIA,Never,None,20.0,No,No,Complete,2022-06-01
+2175,Female,21,Ogun,Rural,Housewife,Private HMO,Never,Occasional,32.2,No,Yes,Complete,2023-12-10
+2176,Female,53,Ogun,Urban,Teacher,NHIA,Never,None,,Yes,No,Complete,2024-12-29
+2177,Female,23,Ogun,Peri-urban,Driver,NHIA,Never,None,20.8,Yes,Yes,Complete,2022-07-16
+2178,Female,33,Other,Urban,Student,Out-of-pocket,Never,Regular,31.9,Yes,Yes,Partial,2023-12-30
+2179,Female,13,Osun,Urban,Student/Child,Out-of-pocket,Never,None,20.5,No,Yes,Partial,2022-10-05
+2180,Male,1,Ogun,Peri-urban,Infant/Toddler,Out-of-pocket,Never,None,21.2,Yes,Yes,Partial,2023-02-16
+2181,Female,55,Ogun,Peri-urban,Farmer,Out-of-pocket,Never,None,27.4,,Yes,Complete,2022-05-13
+2182,Male,11,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,16.4,No,No,Complete,2022-08-12
+2183,Male,3,Ogun,Rural,Infant/Toddler,Out-of-pocket,Never,None,19.5,Yes,No,Partial,2022-05-15
+2184,Male,4,Ogun,Urban,Infant/Toddler,Out-of-pocket,Never,None,22.6,Yes,Yes,Complete,2024-04-24
+2185,Male,11,Ogun,Peri-urban,Student/Child,Out-of-pocket,Never,None,22.3,No,Yes,Complete,2024-05-04
+2186,Male,47,Ogun,Urban,Artisan,Out-of-pocket,Never,None,15.0,No,Yes,Complete,2024-08-03
+2187,Female,29,Ogun,Urban,Teacher,Private HMO,Never,None,28.2,Yes,Yes,Partial,2022-11-12
+2188,Male,67,Ogun,Urban,Farmer,Out-of-pocket,Never,None,23.6,No,No,Complete,2024-07-26
+2189,Female,9,Ogun,Rural,Student/Child,NHIA,Never,None,20.1,No,Yes,None,2024-10-10
+2190,Male,54,Ogun,Peri-urban,Unemployed,Out-of-pocket,Never,Occasional,28.0,No,No,Complete,2022-10-29
+2191,Female,19,Ogun,Urban,Artisan,Out-of-pocket,Former,Occasional,23.7,,Yes,None,2023-02-11
+2192,Female,39,Ogun,Peri-urban,Driver,NHIA,Never,Occasional,30.8,No,Yes,Complete,2023-08-08
+2193,Female,60,Ogun,Rural,Trader,NHIA,Never,Occasional,26.6,No,No,Partial,2023-04-03
+2194,Male,88,Ogun,Rural,Civil servant,Out-of-pocket,Never,None,,No,No,Complete,2023-12-13
+2195,Female,43,Lagos,Peri-urban,Teacher,Out-of-pocket,Never,Occasional,24.8,No,No,None,2025-02-26
+2196,Female,4,Other,Urban,Infant/Toddler,Out-of-pocket,Never,None,12.3,No,No,Complete,2023-10-10
+2197,female,5,Ogun State,Peri-urban,Student/Child,Out-of-pocket,Never,None,19.1,Yes,Yes,None,2023-11-01
+2198,Female,64,Ondo,Rural,Farmer,Out-of-pocket,Never,None,,No,No,Partial,2022-02-22
+2199,Male,24,Lagos,Rural,Trader,Out-of-pocket,Never,Occasional,19.1,No,No,Partial,2024-05-07
+2200,Male,42,Ogun,Rural,Civil servant,Out-of-pocket,,None,29.3,No,Yes,Complete,2024-04-24

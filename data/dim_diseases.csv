@@ -1,0 +1,17 @@
+﻿disease_id,disease_name,disease_category,icd10_code,is_preventable,prevention_measure
+101,Malaria,Infectious (vector-borne),B50,Yes,"Insecticide-treated nets, indoor spraying, IPT in pregnancy, early testing"
+102,Typhoid fever,Infectious (water/food-borne),A01,Yes,"Safe water, food hygiene, handwashing, typhoid vaccine"
+103,Hypertension,Chronic non-communicable,I10,Yes,"Regular BP checks, low salt, weight control, stop smoking, medication adherence"
+104,Type 2 diabetes,Chronic non-communicable,E11,Yes,"Healthy diet, exercise, weight control, regular glucose screening"
+105,Pneumonia,Respiratory infection,J18,Yes,"Childhood vaccines (PCV), clean cooking fuel, stop smoking"
+106,Gastroenteritis,Infectious (water/food-borne),A09,Yes,"Safe water, sanitation, handwashing, ORS"
+107,Urinary tract infection,Infectious,N39.0,Yes,"Hydration, hygiene, early treatment"
+108,Tuberculosis,Infectious (airborne),A15,Yes,"Early case finding, BCG, DOTS treatment adherence, ventilation"
+109,HIV/AIDS,Infectious (viral),B20,Yes,"Testing, condom use, PMTCT, ART adherence"
+110,Sickle cell crisis,Genetic blood disorder,D57,Partly,"Genotype screening and counselling, hydration, folic acid, malaria prevention"
+111,Anaemia,Blood disorder,D64,Yes,"Iron/folate supplements, deworming, malaria control, nutrition"
+112,Road traffic injury,Injury,V89,Yes,"Helmet and seatbelt use, speed control, no drink-driving"
+113,Hepatitis B,Infectious (viral),B16,Yes,"Hepatitis B vaccination, safe injections, screening"
+114,Stroke,Chronic non-communicable,I64,Yes,"Control BP, diabetes and cholesterol, stop smoking, exercise"
+115,Lassa fever,Infectious (viral),A96.2,Yes,"Rodent control, food storage, hospital infection control"
+116,Poliomyelitis,Infectious (viral),A80,Yes,Polio vaccination

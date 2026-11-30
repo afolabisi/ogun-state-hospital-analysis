@@ -1,0 +1,9 @@
+﻿department_id,department_name,department_type,bed_capacity
+11,General Medicine,Clinical,60
+12,Paediatrics,Clinical,40
+13,Obstetrics & Gynaecology,Clinical,35
+14,Accident & Emergency,Emergency,20
+15,Infectious Disease Unit,Specialist,25
+16,Surgery & Orthopaedics,Surgical,45
+17,Chronic Disease Clinic,Specialist,15
+18,Dental,Clinical,0
